@@ -1,0 +1,82 @@
+{
+    "Cheats": [
+        {
+            "Description": "Collect Items Anywhere In Normal Stage",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GZNTLTEI\r\nGZNVTTEL"
+        },
+        {
+            "Description": "Collect Red Ballons Anywhere In Bonus Stage",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GXSNPPEL\r\nGXKNTPEI"
+        },
+        {
+            "Description": "Disable &quot;Hurry!&quot; Timer",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GZENZLVT"
+        },
+        {
+            "Description": "Disable Trap Floors",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SXKYTEOO"
+        },
+        {
+            "Description": "Infinite Lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0070:02"
+        },
+        {
+            "Description": "Infinite Lives",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SLTGNX"
+        },
+        {
+            "Description": "Infinite Lives",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SZTGNZ"
+        },
+        {
+            "Description": "Infinite Time Bonus Stages",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GZEKUZVG"
+        },
+        {
+            "Description": "Invincibility",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AVISVZ"
+        },
+        {
+            "Description": "Invincibility",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GXEIOZEY\r\nASSSXZEI"
+        },
+        {
+            "Description": "Press Start To Complete Level",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OZXKAZIK\r\nVAXKPZLZ\r\nSAXKZZSE\r\nTLXKLZLX\r\nPAXKGZEY\r\nATXKIZIA"
+        },
+        {
+            "Description": "Ropes Don't Change Color When Jumping On Them",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SZOVZXVS\r\nSZOSNKVS"
+        },
+        {
+            "Description": "Start With 9 Lives",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "PATKKE"
+        }
+    ]
+}

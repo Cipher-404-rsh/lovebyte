@@ -1,0 +1,490 @@
+{
+    "Cheats": [
+        {
+            "Description": "1 life for both players",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AEXTLIZA"
+        },
+        {
+            "Description": "6 lives for both players",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "IEXTLIZA"
+        },
+        {
+            "Description": "9 continues",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "TEEVIIZA"
+        },
+        {
+            "Description": "9 lives for both players",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AEXTLIZE"
+        },
+        {
+            "Description": "Activates The 10 Lives Cheat",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AEXVAIZA"
+        },
+        {
+            "Description": "Activating The 10 Lives Cheat Will Give You 30 Lives",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "IOXVZSPE"
+        },
+        {
+            "Description": "After Choosing A 1 Or 2 Player Game, A Stage Select Appears At The Title Screen",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "ENXVYGEI"
+        },
+        {
+            "Description": "At The Title Screen, Push Start Or Select To View All The Demos",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SENTPGSZ"
+        },
+        {
+            "Description": "Bonus life for each enemy soldier shot",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AENTTTZA"
+        },
+        {
+            "Description": "Both Characters Are Invincible",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SOKEIPSL"
+        },
+        {
+            "Description": "Both Characters Invincible",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "81CD:96"
+        },
+        {
+            "Description": "Both Players Have High Score Maxed [Billions]",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07E2:99"
+        },
+        {
+            "Description": "Both Players Have High Score Maxed [Tens &amp; Hundred",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07E0:99"
+        },
+        {
+            "Description": "Both Players Have High Score Maxed [Thousands &amp; Mi",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07E1:99"
+        },
+        {
+            "Description": "Both Players Start With Many Lives",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "NNXTLIZE"
+        },
+        {
+            "Description": "Destroy Every Enemy, Every Barrier With 1 Hit, Any Weapon!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0679:01\r\n067A:01\r\n067B:01\r\n067C:01\r\n067D:01\r\n067E:01\r\n067F:01\r\n0680:01\r\n0681:01\r\n0682:01\r\n0683:01"
+        },
+        {
+            "Description": "Enable Start With 10 Lives Cheat",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07EC:01"
+        },
+        {
+            "Description": "Enemies Continually Hit Anywhere",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GZXXPPEL\r\nXTEZIPAV\r\nAPUXAPEI"
+        },
+        {
+            "Description": "Enemies Die Automatically",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "ZONETKUV\r\nVENEYGSA\r\nLVOXIOIO\r\nAPNUSUAU\r\nOXXNITSX"
+        },
+        {
+            "Description": "Gun Modifier P1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "00B8:00"
+        },
+        {
+            "Description": "Gun Modifier P2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "00B9:00"
+        },
+        {
+            "Description": "Hit Anywhere",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "POXXIOIA\r\nAVVXLOSP"
+        },
+        {
+            "Description": "Infinite continues",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SZOVXZVG"
+        },
+        {
+            "Description": "Infinite Lives - Side and Top Levels - Both Players",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SUEAGIVI"
+        },
+        {
+            "Description": "Infinite Lives P1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0053:03"
+        },
+        {
+            "Description": "Infinite Lives P2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0054:05"
+        },
+        {
+            "Description": "Invincibility P1 (Alternate)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "00D4:55"
+        },
+        {
+            "Description": "Invincibility Side and Top Levels (non-blinking) - Both Players",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AUUEPGEY\r\nTEUEZGZE\r\nAOSAGPEP\r\nAOVEELEP"
+        },
+        {
+            "Description": "Invincibility Top Down Stages",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "ESUEPGEY"
+        },
+        {
+            "Description": "Invincible P1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "00C4:04"
+        },
+        {
+            "Description": "Invincible P2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "00C5:04"
+        },
+        {
+            "Description": "Jump Higher",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "XYSAEEUN"
+        },
+        {
+            "Description": "Jump In Midair",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AEVAPVAI\r\nZUVEPVIV"
+        },
+        {
+            "Description": "Keep Equipped Weapon After Dying",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GZVAZTSP"
+        },
+        {
+            "Description": "Keep Weapon After Dying",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SZVAZTSP\r\nSXXTAISP"
+        },
+        {
+            "Description": "Level Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0050:00"
+        },
+        {
+            "Description": "Moon Jump",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AEVAPVAI\r\nZUVEPVIV\r\nUNVALTOY"
+        },
+        {
+            "Description": "One Hit Kills",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "A201:00"
+        },
+        {
+            "Description": "One Hit Kills Enemies",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AAAZPZ"
+        },
+        {
+            "Description": "P1 - Press Select To Change Weapons",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GKVAGVPX\r\nZSVAITEA\r\nNNVATTES\r\nPZSYXNNN\r\nEASYUNNY\r\nEYSYKNNY\r\nLASYSNNY\r\nGGSYVNNN\r\nUTSYNNNN\r\nVASNENNY\r\nSZSNONNY\r\nOYSNXNNY\r\nPZSNUNNN\r\nAZSNKNNY\r\nEYSNSNNY\r\nAPSNVNNY\r\nVTSNNNNY\r\nELVYENNN\r\nSZVYONNY\r\nELVYXNNN\r\nPZVYUNNN\r\nYAVYKNNN\r\nOGVYSNNN\r\nYAVYVNNY\r\nEIVYNNNY\r\nTAVNENNY\r\nOZVNONNN\r\nNAVNXNNY\r\nIGVNUNNY\r\nELVNKNNN\r\nSAVNSNNY\r\nELVNVNNN\r\nGGVNNNNN\r\nETNYENNN\r\nVANYONNY"
+        },
+        {
+            "Description": "P1 Always Shoot Fireball Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OXOEAAES\r\nKEOEPEPA\r\nSEOEZASL"
+        },
+        {
+            "Description": "P1 Always Shoot Laser Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OXOEAAES\r\nUEOEPEPA\r\nSEOEZASL"
+        },
+        {
+            "Description": "P1 Always Shoot Machine Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OXOEAAES\r\nOEOEPEPA\r\nSEOEZASL"
+        },
+        {
+            "Description": "P1 Always Shoot Regular Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OXOEAAES\r\nEEOEPEPA\r\nSEOEZASL"
+        },
+        {
+            "Description": "P1 Always Shoot Spread Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OXOEAAES\r\nXEOEPEPA\r\nSEOEZASL"
+        },
+        {
+            "Description": "P1 Always Shoot Super Fireball Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OXOEAAES\r\nSEOEPEPA\r\nSEOEZASL"
+        },
+        {
+            "Description": "P1 Always Shoot Weak Fireball Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OXOEAAES\r\nVEOEPEPA\r\nSEOEZASL"
+        },
+        {
+            "Description": "Player 1 Max Score [Billions]",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07E5:99"
+        },
+        {
+            "Description": "Player 1 Max Score [Tens &amp; Hundreds]",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07E3:99"
+        },
+        {
+            "Description": "Player 1 Max Score [Thousands &amp; Millions]",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07E4:99"
+        },
+        {
+            "Description": "Player 2 Max Score [Billions]",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07E8:99"
+        },
+        {
+            "Description": "Player 2 Max Score [Tens &amp; Hundreds]",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07E6:99"
+        },
+        {
+            "Description": "Player 2 Max Score [Thousands &amp; Millions]",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07E7:99"
+        },
+        {
+            "Description": "Press Right On Controller 1 on Title Screen To Enable Start With 10 Lives Cheat",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AEUZZXPA"
+        },
+        {
+            "Description": "Press Right On Controller 1 On Title Screen to Enable Start With 30 Lives Cheat",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AEUZZXPA\r\nIOXVZSPE"
+        },
+        {
+            "Description": "Press Start to Complete Current Level",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GEOVSZPA\r\nAUOVNXPU"
+        },
+        {
+            "Description": "Shots Pierce Through Enemies",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AVVXLOSP"
+        },
+        {
+            "Description": "Skip Intro Screen",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AENTIUVT"
+        },
+        {
+            "Description": "Start a New Game to View the Ending",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AEKTLGAE"
+        },
+        {
+            "Description": "Start at area 2",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "PEETLIAA"
+        },
+        {
+            "Description": "Start at area 3",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "ZEETLIAA"
+        },
+        {
+            "Description": "Start at area 4",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "LEETLIAA"
+        },
+        {
+            "Description": "Start at area 5",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GEETLIAA"
+        },
+        {
+            "Description": "Start at area 6",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "IEETLIAA"
+        },
+        {
+            "Description": "Start at area 7",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "TEETLIAA"
+        },
+        {
+            "Description": "Start Game With Fireball Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "EUUTGIYS\r\nYSXTPSEL\r\nGEUTZIAA"
+        },
+        {
+            "Description": "Start Game With Laser Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "EUUTGIYS\r\nYSXTPSEL\r\nLEUTZIAA"
+        },
+        {
+            "Description": "Start Game With Machine Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "EUUTGIYS\r\nYSXTPSEL\r\nPEUTZIAA"
+        },
+        {
+            "Description": "Start Game With Spray Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "EUUTGIYS\r\nYSXTPSEL\r\nZEUTZIAA"
+        },
+        {
+            "Description": "Start Game With Super Fireball Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "EUUTGIYS\r\nYSXTPSEL\r\nIEUTZIAA"
+        },
+        {
+            "Description": "Start Game With Weak Fireball Gun",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "EUUTGIYS\r\nYSXTPSEL\r\nTEUTZIAA"
+        },
+        {
+            "Description": "Start with Fireball Gun after Dying",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GAVAPTAA"
+        },
+        {
+            "Description": "Start with Laser Gun after Dying",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "LAVAPTAA"
+        },
+        {
+            "Description": "Start with Machine Gun after Dying",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "PAVAPTAA"
+        },
+        {
+            "Description": "Start with Spread Gun after Dying",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "ZAVAPTAA"
+        },
+        {
+            "Description": "Start with Super Fireball Gun after Dying",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "IAVAPTAA"
+        },
+        {
+            "Description": "Start with Weak Fireball Gun after Dying",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "TAVAPTAA"
+        },
+        {
+            "Description": "Walk Faster In Aerial View Stages",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "KNOENUNN\r\nGEEENLPA\r\nGEOEOLPA\r\nKNEEOUNN\r\nKNXAUUNN\r\nKNXASUNN\r\nGEOAULAA\r\nGEOASLAA\r\nGEEEULAA\r\nKNEESUNN\r\nKNOEUUNN\r\nGEOESLAA"
+        },
+        {
+            "Description": "Walk Faster In Horizontal Stages",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GANAOAPA\r\nKYNASENN\r\nKYNESENN"
+        },
+        {
+            "Description": "Weapon Modifier V2 P1 (All weapons rapid fire)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "00B8:80"
+        },
+        {
+            "Description": "Weapon Upgrades Give An Extra Life",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OLSZZOAL"
+        }
+    ]
+}

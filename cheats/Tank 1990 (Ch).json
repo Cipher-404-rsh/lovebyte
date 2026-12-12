@@ -1,0 +1,112 @@
+{
+    "Cheats": [
+        {
+            "Description": "Auto Complete Levels",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AASGGLGP"
+        },
+        {
+            "Description": "Base Cannot Be Destroyed",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GXUTATSA"
+        },
+        {
+            "Description": "Clock Gives 256 Seconds of Freeze Time",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "NNUVIUZE"
+        },
+        {
+            "Description": "Every Stage Contains 10 Enemy Tanks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "ZASGGLGO"
+        },
+        {
+            "Description": "Every Stage Contains 100 Enemy Tanks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GTSGGLGP"
+        },
+        {
+            "Description": "Every Stage Contains 120 Enemy Tanks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AYSGGLGO"
+        },
+        {
+            "Description": "Every Stage Contains 150 Enemy Tanks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "VPSGGLGP"
+        },
+        {
+            "Description": "Every Stage Contains 180 Enemy Tanks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "KLSGGLGP"
+        },
+        {
+            "Description": "Every Stage Contains 200 Enemy Tanks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "EGSGGLGO"
+        },
+        {
+            "Description": "Every Stage Contains 240 Enemy Tanks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "EYSGGLGP"
+        },
+        {
+            "Description": "Every Stage Contains 250 Enemy Tanks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "XYSGGLGO"
+        },
+        {
+            "Description": "Every Stage Contains 255 Enemy Tanks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "NYSGGLGO"
+        },
+        {
+            "Description": "Every Stage Contains 30 Enemy Tanks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "TPSGGLGO"
+        },
+        {
+            "Description": "Every Stage Contains 50 Enemy Tanks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "ZLSGGLGP"
+        },
+        {
+            "Description": "Every Stage Contains 80 Enemy Tanks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AISGGLGP"
+        },
+        {
+            "Description": "Hit Anywhere",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GXKVZYEL\r\nGXUVPYEL"
+        },
+        {
+            "Description": "Press Start to Complete Current Level",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OZOGGZIK\r\nAAOGIXIT\r\nEAOGYXIT"
+        },
+        {
+            "Description": "Start with 9 Lives",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "PAVYXILE"
+        }
+    ]
+}

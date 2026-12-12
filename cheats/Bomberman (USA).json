@@ -1,0 +1,328 @@
+{
+    "Cheats": [
+        {
+            "Description": "Auto Complete Stages",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "EYNGAGEI"
+        },
+        {
+            "Description": "Bombs Can't Destroy Power-Ups",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AAOKXATA"
+        },
+        {
+            "Description": "Can Always Enter The Door",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "EOKGOYEL"
+        },
+        {
+            "Description": "Decrease time",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "VPGKGG"
+        },
+        {
+            "Description": "Demo start (start with remote controller, bigger bombs and more bombsboy)",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AESKGUIZ"
+        },
+        {
+            "Description": "Destroy Any Block",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GESGPYZA\r\nENSGZYEI"
+        },
+        {
+            "Description": "Destroyed Blocks Always Turn into Door",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GEKGLYAA"
+        },
+        {
+            "Description": "Disable title screen demo",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OXEKTLVK"
+        },
+        {
+            "Description": "Don't Loose Items When You Die",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "PEEGTGAA"
+        },
+        {
+            "Description": "Enemies Can't Move",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SZOIIXSO\r\nSZOSYXSO"
+        },
+        {
+            "Description": "Enter Door Whenever",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "009C:00"
+        },
+        {
+            "Description": "Have Detonator",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0077:01"
+        },
+        {
+            "Description": "Hit Anywhere",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AAOGTYYL\r\nAAOKIYAL"
+        },
+        {
+            "Description": "Immune to bomb blasts",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OXVGITSX"
+        },
+        {
+            "Description": "Increase bomb detonation time",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "NYXKUIEX"
+        },
+        {
+            "Description": "Increase timer",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "VYGKGK"
+        },
+        {
+            "Description": "Infinite lives",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SXPKAG"
+        },
+        {
+            "Description": "Infinite Lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0068:02"
+        },
+        {
+            "Description": "Infinite Lives",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SXOEAGVG"
+        },
+        {
+            "Description": "Infinite Time",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SZSGATVG"
+        },
+        {
+            "Description": "Infinite Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0093:FE"
+        },
+        {
+            "Description": "Inmune To Explosions",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0079:01"
+        },
+        {
+            "Description": "Instabombs",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "03C7:01"
+        },
+        {
+            "Description": "Invincibility",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "005C:00"
+        },
+        {
+            "Description": "Invincibility",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AEEIGAPA"
+        },
+        {
+            "Description": "Max Bomb Power",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0073:80"
+        },
+        {
+            "Description": "Never lose remote controller after pick-up",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GXEKLGSA"
+        },
+        {
+            "Description": "Number Of Bombs",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0074:0A"
+        },
+        {
+            "Description": "Perfect Invincibility",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "ATNSPASZ"
+        },
+        {
+            "Description": "Reduce bomb detonation time",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AYXKUIEZ"
+        },
+        {
+            "Description": "Remove All Breakable Blocks",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AAVKXZZA"
+        },
+        {
+            "Description": "Score Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0061:00\r\n0062:00\r\n0063:00\r\n0064:00\r\n0065:00\r\n0066:00\r\n0067:00\r\n0068:00"
+        },
+        {
+            "Description": "Show Location Of Hidden Tiles",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AAPKVL"
+        },
+        {
+            "Description": "Stage Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0058:00"
+        },
+        {
+            "Description": "Start On Level",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AAALGY"
+        },
+        {
+            "Description": "Start On Stage 10",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "ZELGYU"
+        },
+        {
+            "Description": "Start on stage 20",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "GOLGYL"
+        },
+        {
+            "Description": "Start on stage 30",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "TOLGYU"
+        },
+        {
+            "Description": "Start on stage 40",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AXLGYU"
+        },
+        {
+            "Description": "Start on stage 50",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "ZULGYL"
+        },
+        {
+            "Description": "Start with 1 life",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AEZKLL"
+        },
+        {
+            "Description": "Start with 10 lives",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "PEZKLU"
+        },
+        {
+            "Description": "Start With 99 Lives",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "LVXKLLZA"
+        },
+        {
+            "Description": "Start With And Keep Remote Controller",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OXEKVPSX\r\nAESKNKTA"
+        },
+        {
+            "Description": "Start with double power bomb blasts",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AXKKALAP"
+        },
+        {
+            "Description": "Start with maximum power bomb blasts!",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "EEKKALAP"
+        },
+        {
+            "Description": "Start with triple power bomb blasts",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "AUKKALAP"
+        },
+        {
+            "Description": "Start With Walk Through Bombs",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "PAEKLGAA"
+        },
+        {
+            "Description": "Start With Walk Through Walls, Detonator And Inmune To Explosions",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "PEKKGLAA"
+        },
+        {
+            "Description": "Stop timer",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "SZIGAT"
+        },
+        {
+            "Description": "Use Up To 9 Bombs",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "XZEGNIVZ\r\nPAEKEIGN"
+        },
+        {
+            "Description": "Walk Through Bombs",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0078:01"
+        },
+        {
+            "Description": "Walk Through Walls",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0076:01"
+        },
+        {
+            "Description": "Walk Through Walls",
+            "Type": "NesGameGenie",
+            "Enabled": false,
+            "Codes": "OZNKNNPK\r\nAEEGEYPA"
+        }
+    ]
+}

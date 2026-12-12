@@ -1,0 +1,5200 @@
+{
+    "Cheats": [
+        {
+            "Description": "Always Underground BGM",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "00F4:04"
+        },
+        {
+            "Description": "Replace Enemy Sprites (coin counter determines sprite)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E8B5:00:08\r\nE8BA:AD:85\r\nE8BB:5E:03\r\nE8BC:07:A9\r\nE8BD:EA:15"
+        },
+        {
+            "Description": "Replace the Ground Music with Sky/Clouds Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E8:10:01"
+        },
+        {
+            "Description": "Replace the Underground Music with Castle Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E9:08:04"
+        },
+        {
+            "Description": "Replace the Underground Music with Ground Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E9:01:04"
+        },
+        {
+            "Description": "Replace the Underground Music with Underwater Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E9:02:04"
+        },
+        {
+            "Description": "\"Circus\" Music All The Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9107:3C\r\n9108:AD"
+        },
+        {
+            "Description": "1 Life When You Die",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "91D9:FE"
+        },
+        {
+            "Description": "1-2 & 4-2 Warpzone is 2,3,4. End of 4-2 is 0-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "96F9:CA:E8"
+        },
+        {
+            "Description": "1-2 WarpZone is World 5 or -1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "96F8:00:08"
+        },
+        {
+            "Description": "8-4 Does not loop",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C08C:60:A5"
+        },
+        {
+            "Description": "8-4 Princess Ending, princess is another castle",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "840B:F0:C9\r\n840C:07:03\r\n842A:00:09"
+        },
+        {
+            "Description": "8-4 Toad Ending, princess is in another castle",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EA19:00:1D\r\n840B:F0:C9\r\n840C:07:03\r\n842A:00:09"
+        },
+        {
+            "Description": "8-4 Toad Ending, Thank-you",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EA19:00:1D\r\n840C:07:03\r\n842A:00:09"
+        },
+        {
+            "Description": "A lot Easier Spring Jump",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B916:08:04"
+        },
+        {
+            "Description": "A Vine Grows Out Of The Ground",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9199:98"
+        },
+        {
+            "Description": "After Falling In A Hole, You Appear From Above",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BFF3:A9:95"
+        },
+        {
+            "Description": "After Stomping an Enemy you get a 1-UP",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D9DD:8D:04"
+        },
+        {
+            "Description": "After The First Pipe, Mario Keeps On Going Forever (no Obsticles)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "951B:EF"
+        },
+        {
+            "Description": "After you stomp on an enemy you get 8000 pts.",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D9DD:88:04"
+        },
+        {
+            "Description": "Air Bubbles Come Out Of Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B671:F0:D0"
+        },
+        {
+            "Description": "All Background Elements (hills, clouds, fences, etc.) Become Breakable Bricks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9445:A9:BD\r\n9446:51:8A\r\n9447:EA:93"
+        },
+        {
+            "Description": "All Backgrounds Replaced With Castle Walls",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9455:A2:AE\r\n9456:02:41\r\n9457:EA:07"
+        },
+        {
+            "Description": "All Backgrounds Replaced With Water",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9455:A2:AE\r\n9456:01:41\r\n9457:EA:07"
+        },
+        {
+            "Description": "All Blocks Are Smashable",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BD04:ED"
+        },
+        {
+            "Description": "All Breakable Bricks Are ? Coin Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:C0:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are ? Powerup Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:C1:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Axes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:C5:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Bonus Room Clouds",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:88:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:C2:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Deleted",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:00:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Flagpole Bases",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:24:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Ground",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:54:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Invisible Solid Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:23:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Regular Brick 1-up Boxes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:59:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Regular Brick Multiple Coin Boxes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:58:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Regular Brick Powerup Boxes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:55:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Regular Brick Starman Boxes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:57:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Regular Brick Vine Boxes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:56:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Staircase Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:61:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Unused Brick 1Up Boxes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:5E:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Unused Brick Multiple Coin Boxes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:5D:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Unused Brick Powerup Boxes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:5A:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Unused Brick Starman Boxes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:5C:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Breakable Bricks Are Unused Brick Vine Boxes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A9:AC\r\n9A2F:5B:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "All Castles Are Missing, But Game Still Plays Normally",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "981F:ED"
+        },
+        {
+            "Description": "All Enemies Are Bloopers (squid)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1F1:A9:B1\r\nC1F2:07:E9"
+        },
+        {
+            "Description": "All Enemies Are Fire Bars (CCW)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1F1:A9:B1\r\nC1F2:1E:E9"
+        },
+        {
+            "Description": "All Enemies Are Gone! (Sorry, This Code Doesn't Seem To Work On The SMB Only Version.)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D695:56"
+        },
+        {
+            "Description": "All Enemies Are Jumping Fish!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1F1:A9:B1\r\nC1F2:14:E9"
+        },
+        {
+            "Description": "All Enemies Are Randomly-Spawning Bullet Bills",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1F1:A9:B1\r\nC1F2:17:E9"
+        },
+        {
+            "Description": "All Enemies Are... (insert enemy here)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1F1:A9:B1\r\n8096:12"
+        },
+        {
+            "Description": "All Enemies Behave Like Hammer Bros.",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C905:A9:B5\r\nC906:05:16"
+        },
+        {
+            "Description": "All Enemies Invisible (excluding firebars)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EBAA:60:BD"
+        },
+        {
+            "Description": "All Enemies Throw Hammers",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C900:ED"
+        },
+        {
+            "Description": "All Enemies Throw Hammers",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E080:20"
+        },
+        {
+            "Description": "All Pits Are GONE!!! (Yipee!!!)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9B9A:00"
+        },
+        {
+            "Description": "All Powerups  Become ??",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0039:00"
+        },
+        {
+            "Description": "All Powerups Are Stars",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BDD7:18\r\nBDD9:02"
+        },
+        {
+            "Description": "All Question blocks are also infinite coin blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BD21:C0:C4"
+        },
+        {
+            "Description": "All Question blocks are also infinite power blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BD21:C1:C4"
+        },
+        {
+            "Description": "All question blocks become coin blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "95F1:A9:B1\r\n95F2:07:E7"
+        },
+        {
+            "Description": "All question blocks become single coin blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "95F1:A9:B1\r\n95F2:01:E7"
+        },
+        {
+            "Description": "All question blocks become Vine Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "95F1:A9:B1\r\n95F2:2F:E7"
+        },
+        {
+            "Description": "All Secrets In Blocks Revealed",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8C2F:9F\r\n8C03:CE\r\n8C07:A1\r\n8C0B:29\r\n8C0F:2E\r\n8C13:9F\r\n8C17:CE\r\n8C1B:A1\r\n8C1F:29\r\n8C23:2E\r\n8C27:9F\r\n8C2B:2E\r\n8C93:CE\r\n8C8F:2E"
+        },
+        {
+            "Description": "All Sprites Share Mario's Palette And Are Behind The Scenary",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F2A1:06:04"
+        },
+        {
+            "Description": "Allow More than 127 Lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "91DC:50:10"
+        },
+        {
+            "Description": "Allways Get Fireworks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D2F6:86:07"
+        },
+        {
+            "Description": "Altered Water Music Followed By Endless Loop Of Normal Water Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E8:A2"
+        },
+        {
+            "Description": "Alternate Game Over Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:10:02"
+        },
+        {
+            "Description": "Alternate Level Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0760:01"
+        },
+        {
+            "Description": "Always Big",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0754:00\r\n0756:01"
+        },
+        {
+            "Description": "Always Castle BGM",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "00F4:08"
+        },
+        {
+            "Description": "Always Crouched",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "000B:04"
+        },
+        {
+            "Description": "Always Fire Power - Start Big (Filled Request)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B62A:00\r\n8603:00\r\n85A4:02\r\n85B1:AD\r\n918F:54\r\n85A9:00\r\n85AB:54"
+        },
+        {
+            "Description": "Always Get Fireworks (Based on Total Life Value)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D2F5:5A:FA\r\nD2F7:4C:C9\r\nD2F8:09:01\r\nD2F9:D3:F0"
+        },
+        {
+            "Description": "Always Have Fireball",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0754:00\r\n0756:02"
+        },
+        {
+            "Description": "Always Have Firepower",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B626:22"
+        },
+        {
+            "Description": "Always Have Starman Power",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "079F:20"
+        },
+        {
+            "Description": "Always Look Like Fire Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8602:55"
+        },
+        {
+            "Description": "Always Overworld BGM",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "00F4:01"
+        },
+        {
+            "Description": "Always Running",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0783:0A"
+        },
+        {
+            "Description": "Always Running",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B543:50:D0"
+        },
+        {
+            "Description": "Always Seem Big",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B32B:8D:AC"
+        },
+        {
+            "Description": "Always Shoot Fireballs",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B629:24:90"
+        },
+        {
+            "Description": "Always Star BGM",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "00F4:40"
+        },
+        {
+            "Description": "Always Stay Big",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B263:A9\r\nB264:00\r\nD936:AD"
+        },
+        {
+            "Description": "Always Swimming",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9151:00"
+        },
+        {
+            "Description": "Always Walk Slowly",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B531:D0:F0"
+        },
+        {
+            "Description": "Always Walk Slowly (Right Direction)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B568:F0:D0"
+        },
+        {
+            "Description": "Another Power Up On Enemies Code",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D885:11"
+        },
+        {
+            "Description": "Another strange world code",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "959B:A8"
+        },
+        {
+            "Description": "Auto Fire",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B631:CC:25"
+        },
+        {
+            "Description": "Auto Scroll & Always Scroll (Speed 1)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "AFA8:00:52\r\nAF94:B8:FF\r\nAF95:AF:06\r\n9712:AD:8D"
+        },
+        {
+            "Description": "Auto Scroll (Speed 1)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "AFA8:00:52\r\nAF94:B8:FF\r\nAF95:AF:06"
+        },
+        {
+            "Description": "Auto Scroll (Speed 2)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "AFA8:00:52\r\nAF94:B6:FF\r\nAF95:AF:06"
+        },
+        {
+            "Description": "Auto Scroll (Speed 3)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "AFA8:00:52\r\nAF94:99:FF\r\nAF95:AF:06"
+        },
+        {
+            "Description": "Automatically Jump On Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D911:F0:D0"
+        },
+        {
+            "Description": "Automatically Jump On Enemies (Alt)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D8FD:50:D0"
+        },
+        {
+            "Description": "Automatically Move Forward",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BF23:21"
+        },
+        {
+            "Description": "Automatically Shoot Fireballs (Unless holding B)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B62F:D0:F0"
+        },
+        {
+            "Description": "Axe is Solid",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DD2B:2D:0E\r\nDD2C:DD:DE"
+        },
+        {
+            "Description": "Background Elements Slightly Rearranged",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9413:A9:AD\r\n9414:02:25\r\n9415:EA:07"
+        },
+        {
+            "Description": "Background Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0742:00"
+        },
+        {
+            "Description": "Backgrounds Removed From Watery Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9455:A2:AE\r\n9456:00:41\r\n9457:EA:07"
+        },
+        {
+            "Description": "Beat 8-4, and go to world 9",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "846C:00:1A"
+        },
+        {
+            "Description": "Beat game after World 1 (can modify)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "846A:01:07"
+        },
+        {
+            "Description": "Big Mario After Loosing a Life",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9268:00:01"
+        },
+        {
+            "Description": "Black & Blue World",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "88E7:0F"
+        },
+        {
+            "Description": "Black Background Is Blue Sky",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "861C:F0:D0"
+        },
+        {
+            "Description": "Block Multiplier x 2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A4B:01:00"
+        },
+        {
+            "Description": "Block Multiplier x 3",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A4B:02:00"
+        },
+        {
+            "Description": "Blocks Look Like They Haven't Been Used After You Hit Them",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A99:11"
+        },
+        {
+            "Description": "Blocks Turn Invisible After Hitting Them",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BEE0:D0:F0"
+        },
+        {
+            "Description": "Blue",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9013:8D"
+        },
+        {
+            "Description": "Blue And Orange Worlds",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "85C0:21"
+        },
+        {
+            "Description": "Boomerang Fireball",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B6E7:00:06"
+        },
+        {
+            "Description": "Boomerang Fireball",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F1D1:D9:99"
+        },
+        {
+            "Description": "Boomerang Fireball",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "03D2:00"
+        },
+        {
+            "Description": "Both Players Start With One Life",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "906B:88"
+        },
+        {
+            "Description": "Both Small Mario And Big Mario Can Break Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BCF4:52\r\nBD15:52"
+        },
+        {
+            "Description": "Bouncy Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EED1:19"
+        },
+        {
+            "Description": "Bowser does not shoot fireballs",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D159:F0:A9"
+        },
+        {
+            "Description": "Bowser Shots On All Stages",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C884:90"
+        },
+        {
+            "Description": "Bowser's Powerup Starman Challenge",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D888:10"
+        },
+        {
+            "Description": "Boxes Rain When You Hit Them",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BED0:81"
+        },
+        {
+            "Description": "Boxes Turn Invisible When Touched",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BEE3:33"
+        },
+        {
+            "Description": "Break A Block And Game Code Appears",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8AB5:AA"
+        },
+        {
+            "Description": "Break A Brick And It Will Cut In Half And Turn Over. (Weird!)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BE83:88"
+        },
+        {
+            "Description": "Break ground objects as Big Mario challenge (Duck jump for normal progression",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E3CC:48:04"
+        },
+        {
+            "Description": "Breakable Blocks Are Clouds",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A34:D0:F0"
+        },
+        {
+            "Description": "Brick Replacement: Axes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A2E:A0:AC\r\n9A2F:25:4E\r\n9A30:EA:07"
+        },
+        {
+            "Description": "Bubbles Emanate From Player's Mouth",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B671:30:D0"
+        },
+        {
+            "Description": "Bubbles!!!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "89B8:B3"
+        },
+        {
+            "Description": "Bullet Bills In 1-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9F07:97"
+        },
+        {
+            "Description": "Bumping a Bumpable Block Causes it to Disappear",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BD41:E7\r\nBD42:00"
+        },
+        {
+            "Description": "Bumping Bricks Turns Solid",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BEF1:FF"
+        },
+        {
+            "Description": "Buzzy Beetles are no longer FIREPROOF, BUT ALL OTHER enemies are!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D756:D0:F0"
+        },
+        {
+            "Description": "Can barely move left and jump left",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B440:FF:D8\r\nB441:FF:E8"
+        },
+        {
+            "Description": "Can Break Any Block",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DCD9:00"
+        },
+        {
+            "Description": "Can Break Most Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DCD9:00:10"
+        },
+        {
+            "Description": "Can Continue Jumping On A Squished Enemy (alt)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D8B5:D0:F0"
+        },
+        {
+            "Description": "Can Continue Jumping On A Squished Enemy (Easy 1ups)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D8A9:D0:F0"
+        },
+        {
+            "Description": "Can Hit ?-Blocks Under Water",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DCDE:00"
+        },
+        {
+            "Description": "Can Jump on All Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D8BA:00:71\r\nD8AE:00:7D\r\nD8BF:00:6C\r\nD8B2:00:79\r\nD8AA:00:4E\r\nD96E:00:BD"
+        },
+        {
+            "Description": "Can Move LEFT or RIGHT While Crouched",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B123:10:F0"
+        },
+        {
+            "Description": "Can Run Under Water",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B532:00"
+        },
+        {
+            "Description": "Can Shoot Fireballs While Crouched",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B647:30:D0"
+        },
+        {
+            "Description": "Can Stomp Enemies Under Water",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D8BF:00"
+        },
+        {
+            "Description": "Can Swim Over The Surface Of Water",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B508:50"
+        },
+        {
+            "Description": "Can Walk on Clouds. Also can break clouds when Big.",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9506:01:88"
+        },
+        {
+            "Description": "Can't Die to Enemies (can change their direction)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D958:60"
+        },
+        {
+            "Description": "Can't Go Down Bonus Pipes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "98E1:3B"
+        },
+        {
+            "Description": "Can't move left, hard to stop walking",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B361:A5:85\r\nB608:EA:ED\r\nB609:EA:01\r\nB60A:EA:07"
+        },
+        {
+            "Description": "Can't See Pits",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DD0D:18"
+        },
+        {
+            "Description": "Can't See Your Lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8800:8C"
+        },
+        {
+            "Description": "Can't See Your Lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8800:80"
+        },
+        {
+            "Description": "Can't walk Left or Jump Left",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B440:00:D8\r\nB441:00:E8"
+        },
+        {
+            "Description": "Castle Land!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "95A9:30:F0"
+        },
+        {
+            "Description": "Castle Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D81C:08"
+        },
+        {
+            "Description": "Castle Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:08:02\r\n922F:FB:FC"
+        },
+        {
+            "Description": "Castle Music All The Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9107:61\r\n9111:E8"
+        },
+        {
+            "Description": "Change Enemies when collecting coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC0D:E9:5E\r\nBC0E:00:07"
+        },
+        {
+            "Description": "Changes All Area Music Selections",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9114:FC:FB"
+        },
+        {
+            "Description": "Changes Mario's Colors",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EFD1:19"
+        },
+        {
+            "Description": "Checkered Levels",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "89A0:A1"
+        },
+        {
+            "Description": "Checkpoint is much further",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9203:EA:4A"
+        },
+        {
+            "Description": "Climb Anywhere",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "001D:03"
+        },
+        {
+            "Description": "Climb into Bonus Cloud ASAP",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B0B2:00:32"
+        },
+        {
+            "Description": "Cloud Scenary (Overworlds Only)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9423:8D:79"
+        },
+        {
+            "Description": "Cloud Worls. Turns All Blocks Into Clouds",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9484:44"
+        },
+        {
+            "Description": "Cloud/Star Man Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E8:10\r\n90E8:40"
+        },
+        {
+            "Description": "Cloud/Star Man Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:10:02\r\n922F:FB:FC\r\n922D:40:02"
+        },
+        {
+            "Description": "Clouds, Trees, Fences In Underground Stages; Clear Skys On Stages That Normally Have Clouds, Trees, Fences",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9411:D0:F0"
+        },
+        {
+            "Description": "Coin Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07EC:00\r\n07ED:00\r\n07EE:00"
+        },
+        {
+            "Description": "Coins & boxes don't flash",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A19:F8"
+        },
+        {
+            "Description": "Coins Modifier (Seconds Digit)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07EE:00"
+        },
+        {
+            "Description": "Coins Modifier (Tens Digit)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07ED:00"
+        },
+        {
+            "Description": "Coins never flash",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A19:65"
+        },
+        {
+            "Description": "Coins sound different when collected",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F536:AE"
+        },
+        {
+            "Description": "Coins Worth 10",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BBFF:0A:01"
+        },
+        {
+            "Description": "Coins worth 1000 points",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC23:0A:02"
+        },
+        {
+            "Description": "Coins worth 800 points",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC23:08:02"
+        },
+        {
+            "Description": "Coins, Question Mark Blocks All Flash And Extra Step To Black",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A2F:C0:C9"
+        },
+        {
+            "Description": "Coins, Question Mark Blocks All Flash And Extra Step To Black",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A2F:C0:C9"
+        },
+        {
+            "Description": "Coins, Question Mark Blocks All Flash Random Palettes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A2F:29:C9"
+        },
+        {
+            "Description": "Coins, Question Mark Blocks Are Black",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A13:21:F4"
+        },
+        {
+            "Description": "Coins, Question Mark Blocks Are Inverted",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A2E:05:06"
+        },
+        {
+            "Description": "Coins, Question Mark Blocks Are Inverted",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A2E:05:06"
+        },
+        {
+            "Description": "Collect Coins to change level layout",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC0D:E7:5E\r\nBC0E:00:07"
+        },
+        {
+            "Description": "Collecting Coins *SCRAMBLES* Level Tiles",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC0D:E8\r\nBC0E:00"
+        },
+        {
+            "Description": "Color Blind Mario When He Gets A Mushroom",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "89FD:8D"
+        },
+        {
+            "Description": "Color Change",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8970:E1"
+        },
+        {
+            "Description": "Continue at checkpoint",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "920B:D0:90"
+        },
+        {
+            "Description": "Continue at checkpoint (screen 5)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "920A:00:04\r\n920C:00:02\r\n920E:05:00"
+        },
+        {
+            "Description": "Continue once at checkpoint (further in level)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "920B:D0:90\r\n9203:EA:4A"
+        },
+        {
+            "Description": "Control Mario (some glitch levels)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B07E:00:04\r\nB077:00:6E"
+        },
+        {
+            "Description": "Control Mario At Menu",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "82BC:01:00\r\n82BE:70:FC\r\n82BF:07:06"
+        },
+        {
+            "Description": "Control Mario in entrances that lead to underground",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B08B:F5:E6"
+        },
+        {
+            "Description": "Control Mario In Entrence To 1-2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B08B:F5"
+        },
+        {
+            "Description": "Control Your Fireball's Descent With A or B",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B6C3:A5:A9\r\nB6C4:0A:50"
+        },
+        {
+            "Description": "Cool Colors",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8971:59"
+        },
+        {
+            "Description": "Crazy Boxes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BEE3:3B"
+        },
+        {
+            "Description": "Crazy Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8F03:99"
+        },
+        {
+            "Description": "Crazy Enemies & Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EFD0:88"
+        },
+        {
+            "Description": "Create Fireball Fireworks (B)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B629:24:90\r\nE1D2:00:1C\r\nE1D7:00:17\r\nB6A3:A9:A5\r\nB6A4:32:CE\r\nE1F9:08:02\r\nE1FB:FE:FF\r\nB650:00:20"
+        },
+        {
+            "Description": "Create Vine in Cloud Bonus",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B964:08:01"
+        },
+        {
+            "Description": "Cut Off Numbers",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8546:F4"
+        },
+        {
+            "Description": "Danger Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "06CB:BE"
+        },
+        {
+            "Description": "Dark Monsters & ? Boxes Don't Flash",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "89E8:E6"
+        },
+        {
+            "Description": "Death Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:01:02"
+        },
+        {
+            "Description": "Default Value",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D81C:40"
+        },
+        {
+            "Description": "Default Value",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:02:02"
+        },
+        {
+            "Description": "Demo Mario Continues walking",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "82CC:17:70\r\n82CE:60:8D"
+        },
+        {
+            "Description": "Demo Mario Jumps More",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8347:C1:42\r\n8348:C1:C2\r\n8349:01:02\r\n8352:C1:02\r\n8353:01:80\r\n8354:C1:00\r\n8368:20:01\r\n8369:30:FF"
+        },
+        {
+            "Description": "Demo Mario Moves RIGHT more",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8342:01\r\n8347:83\r\n8348:83\r\n8349:01\r\n8352:83\r\n8354:02\r\n8355:83\r\n835D:15\r\n835E:30"
+        },
+        {
+            "Description": "Demo Mario Walks Further",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8352:C1:02\r\n8353:C1:80\r\n8354:C1:00\r\n8368:20:01"
+        },
+        {
+            "Description": "Demo Starts Really Fast",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8109:39"
+        },
+        {
+            "Description": "Destroy Blocks With Body",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DDAC:D0:B0"
+        },
+        {
+            "Description": "Destroy Blocks With Your Head",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DCC9:90:B0"
+        },
+        {
+            "Description": "Destroy Most Blocks With Your Feet",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DD04:30:B0"
+        },
+        {
+            "Description": "Die to Beat Level",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "91D9:4C:CE\r\n91DA:FD:5A\r\n91DB:B2:07"
+        },
+        {
+            "Description": "Different Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9CAC:EA"
+        },
+        {
+            "Description": "Disable Audio",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F2D3:F0:D0"
+        },
+        {
+            "Description": "Disable Checkpoint",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9205:00:0F"
+        },
+        {
+            "Description": "Disable Fast Music When Timer is Less Than 100",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B784:A5:85"
+        },
+        {
+            "Description": "Disable Fireball Object Collision",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E1F6:B5:95"
+        },
+        {
+            "Description": "Don't Fall From Walking Or Running Off Platforms, Pipes or Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DC7C:30:F0"
+        },
+        {
+            "Description": "Don't Get Stuck At The Top Of The Screen",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B077:00\r\n917C:00"
+        },
+        {
+            "Description": "Double Power-Ups!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D811:19"
+        },
+        {
+            "Description": "Dungeon Music All The Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9107:61"
+        },
+        {
+            "Description": "Easier Spring Jump",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B916:05:04"
+        },
+        {
+            "Description": "Easy Life Stomping (Allowed to touch ground)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DD57:AD:8D"
+        },
+        {
+            "Description": "Enable All World Select (0-256) After Hardmode/Second Quest",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "82A2:FF:07"
+        },
+        {
+            "Description": "Enable Hard Mode",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07FC:01"
+        },
+        {
+            "Description": "Enable Hard Mode",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07FC:01"
+        },
+        {
+            "Description": "Enable Level Select Only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8270:00:4A"
+        },
+        {
+            "Description": "Enable Music And Sound Effects On the Title Screen",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F2D3:10:D0\r\n90F0:30:F0"
+        },
+        {
+            "Description": "Enables Level Select",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8270:00"
+        },
+        {
+            "Description": "End Of Castle Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:08:02"
+        },
+        {
+            "Description": "End Of Level Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:20:02"
+        },
+        {
+            "Description": "Enemies & Mushrooms Move Very Quickly (yet another hard mode)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "CA78:1A:00"
+        },
+        {
+            "Description": "Enemies And Powerups Can't Move",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E115:D0:F0"
+        },
+        {
+            "Description": "Enemies Are Bullet Bill",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E8C0:F0:D0"
+        },
+        {
+            "Description": "Enemies Are Glitchy Looking Bowsers",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E8F5:D0:F0"
+        },
+        {
+            "Description": "Enemies Are Headless Bowser",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "907B:F0:D0"
+        },
+        {
+            "Description": "Enemies Are In The Wrong Places & Move The Wrong Way",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F1F4:30"
+        },
+        {
+            "Description": "Enemies Are Part Of The Background",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D898:51"
+        },
+        {
+            "Description": "Enemies Are Stuck!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C8FC:00"
+        },
+        {
+            "Description": "Enemies Are Taken As Power Up On Sight",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D880:04"
+        },
+        {
+            "Description": "Enemies Are Tricky!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C8E8:79"
+        },
+        {
+            "Description": "Enemies Are Upside Down",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E8E9:F0:D0"
+        },
+        {
+            "Description": "Enemies Are Upside Down (Alt)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EA67:D0:F0"
+        },
+        {
+            "Description": "Enemies Can Go Thru Pipes, Walls, And Blocks! Mario (as Usual) Can't Go Thru Pipes, Walls, Or Blocks. This Code Really Changes The Way You Play SMB",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E107:51"
+        },
+        {
+            "Description": "Enemies Can't Harm You",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0491:01\r\n0492:01\r\n0493:01\r\n0494:01\r\n0495:01"
+        },
+        {
+            "Description": "Enemies Continually Hit Anywhere",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B696:00:27\r\nB62A:00:43\r\nB68B:A9:B5\r\nB68C:01:24\r\nB690:95:B4\r\nD721:24:90"
+        },
+        {
+            "Description": "Enemies Continually Hit Anywhere",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D876:10:B0\r\nD88E:00:06"
+        },
+        {
+            "Description": "Enemies Die On Sight",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D88E:00\r\nD876:50"
+        },
+        {
+            "Description": "Enemies Don't Die When You Jump On Them, So By Jumping On The Same One Over And Over,  You Get Several 1 Up's. But Shooting Them Does Kill Them",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E082:8C"
+        },
+        {
+            "Description": "Enemies don't fall from walking or running off platforms, pipes or blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E0F9:2C:B9"
+        },
+        {
+            "Description": "Enemies Don't Fall From Walking Or Running Off Platforms, Pipes Or Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E0F9:2C:B9"
+        },
+        {
+            "Description": "Enemies Fall Thru The Floor",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "CA88:F0:D0"
+        },
+        {
+            "Description": "Enemies Follow You But Don't Hurt You",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C8E8:FF"
+        },
+        {
+            "Description": "Enemies Follow You! (Best If You Use This Code With SSASSA)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E883:7C"
+        },
+        {
+            "Description": "Enemies Go Thru Stuff",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E115:F8"
+        },
+        {
+            "Description": "Enemies Look Like Spring Boards",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E8D7:F0:D0"
+        },
+        {
+            "Description": "Enemies Only Move Left",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BF30:86"
+        },
+        {
+            "Description": "Enemies run right fast",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C317:51:0C"
+        },
+        {
+            "Description": "enemies that are flattened stay on screen and slide",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "CA7F:EB:B5"
+        },
+        {
+            "Description": "Enemies That Are Up On Blocks Don't Fall Down (and Other Oddities)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E0F9:06"
+        },
+        {
+            "Description": "Enemies That Fall From One Platform To A Lower One Die",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E08E:F0:D0"
+        },
+        {
+            "Description": "Enemies turbo runs right",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C317:75:0C"
+        },
+        {
+            "Description": "Enemies Walk Away From Pits",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E0F9:79:B9"
+        },
+        {
+            "Description": "Enemies Walk Away From Pits",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E0F9:79:B9"
+        },
+        {
+            "Description": "Enemies walk right by default",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C360:01:02\r\nC30C:07:F8"
+        },
+        {
+            "Description": "Enemies walk right super slowly",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C317:6C:0C"
+        },
+        {
+            "Description": "Enemies Walk Thru Objects And Walk On Air",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DFC5:F0:D0"
+        },
+        {
+            "Description": "Enemies When Killed And Powerups Give 1Up",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "84E5:00:07"
+        },
+        {
+            "Description": "Enemy Modifiers",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0016:00\r\n0017:00\r\n0018:00\r\n0019:00\r\n001A:00"
+        },
+        {
+            "Description": "Enter Pipes & Change the Area Instantly!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DEFB:01:30"
+        },
+        {
+            "Description": "Enter Vertical & Horizontal Pipes instantly",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B20F:00:0E"
+        },
+        {
+            "Description": "Ever Have Trouble Remembering Which Pipes You Can And Can't Go Down? Well, This Code Solves That Problem! The Pipes You Can't Go Down Are Upside-down, The Pipes You Can Go Down Are Normal",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "98ED:70"
+        },
+        {
+            "Description": "Every Enemy Killed Gives 1Up",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0110:0B\r\n0111:0B\r\n0112:0B\r\n0113:0B\r\n0114:0B"
+        },
+        {
+            "Description": "Every Enemy Killed with Shell Gives 1Up",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0125:08\r\n0126:08\r\n0127:08\r\n0128:08\r\n0129:08"
+        },
+        {
+            "Description": "Every level 4, Princess Ending, your quest is over text",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EA17:00:07\r\n8408:00:07\r\n842B:D0:88\r\n842C:07:C0"
+        },
+        {
+            "Description": "Everything Is Invisible Except Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "88C5:C1"
+        },
+        {
+            "Description": "Exploding Fireballs!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "ED16:E5"
+        },
+        {
+            "Description": "Extend Coins, Question Mark Block Flashing Palette To The Maximum Of 28",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A30:1C:06"
+        },
+        {
+            "Description": "Extend Coins, Question Mark Block Flashing Palette To The Maximum Of 28",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A30:1C:06"
+        },
+        {
+            "Description": "Extra Goombas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C74D:5F"
+        },
+        {
+            "Description": "Extra Life Every 10 Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:0A:64"
+        },
+        {
+            "Description": "Extra Life Every 150 Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:96:64"
+        },
+        {
+            "Description": "Extra Life Every 20 Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:14:64"
+        },
+        {
+            "Description": "Extra Life Every 200 Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:C8:64"
+        },
+        {
+            "Description": "Extra Life Every 250 Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:FA:64"
+        },
+        {
+            "Description": "Extra Life Every 30 Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:1E:64"
+        },
+        {
+            "Description": "Extra Life Every 50 Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:32:64"
+        },
+        {
+            "Description": "Extra Live Every 2 Coins Instead Of 10 Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:02"
+        },
+        {
+            "Description": "Fake Boxes & Weird Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "89F8:F7"
+        },
+        {
+            "Description": "Falling Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C004:04"
+        },
+        {
+            "Description": "Falling Doesn't Kill You",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BFF1:C9:65"
+        },
+        {
+            "Description": "Far Apart Sprites And Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F2B7:10:08"
+        },
+        {
+            "Description": "Fast Goombas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DFF6:65"
+        },
+        {
+            "Description": "Fast-mo Game",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8019:09"
+        },
+        {
+            "Description": "Faster Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C902:ED"
+        },
+        {
+            "Description": "Faster Run",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B366:80"
+        },
+        {
+            "Description": "Fence Scenary (Overworlds Only)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9423:6D:79"
+        },
+        {
+            "Description": "Fire!!!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9F07:95"
+        },
+        {
+            "Description": "Fireball Grenades (read info)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B687:00\r\nB688:00"
+        },
+        {
+            "Description": "Fireball Nose Sword",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B633:30:D0\r\nB639:05:01\r\nB63D:30:D0"
+        },
+        {
+            "Description": "Fireball Powerup Looks Like Luigi (Affects Both Players)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "85E2:19:16"
+        },
+        {
+            "Description": "Fireballs Are Green (Castles)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8D2C:1A:16\r\n8D2E:29:27"
+        },
+        {
+            "Description": "Fireballs Are Green (Overworld)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8CE4:1A:16\r\n8CE6:29:27"
+        },
+        {
+            "Description": "Fireballs Are Green (Underground)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8D08:1A:16\r\n8D0A:29:27"
+        },
+        {
+            "Description": "Fireballs Are Green (Underwater)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8CC0:1A:16\r\n8CC2:29:27"
+        },
+        {
+            "Description": "Fireballs Bounce Through Solid Objects",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E1F5:01:80"
+        },
+        {
+            "Description": "Fireballs Can Kill Bowser's Fire And Bullet Bill",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D794:00:2E"
+        },
+        {
+            "Description": "Fireballs Can Kill Buzzy Beetle",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D757:00:6B"
+        },
+        {
+            "Description": "Fireballs Can Kill Podoboo",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D790:00:32\r\nE02A:00:04"
+        },
+        {
+            "Description": "Fireballs Don't Bounce",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E1DE:F0:D0"
+        },
+        {
+            "Description": "Fireballs Fly Perfectly Straight",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B6C4:FF:50\r\nB6C8:00:03"
+        },
+        {
+            "Description": "Fireballs Fly Straight #2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E1D2:11:1C"
+        },
+        {
+            "Description": "Fireballs Have Near-Horizontal Movement",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B6C8:00:03"
+        },
+        {
+            "Description": "Fireballs Hit Anywhere",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D721:24:90"
+        },
+        {
+            "Description": "Fireballs insta collision",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E1D2:00:1C\r\nE1D7:00:17"
+        },
+        {
+            "Description": "Fireballs make no sound on Object Collision",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E1F9:00:02"
+        },
+        {
+            "Description": "Fireballs make shell sound on collision",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E1F9:04:02"
+        },
+        {
+            "Description": "Fireballs Pierce Through Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D725:A5:95"
+        },
+        {
+            "Description": "Firebar Spin Speed is Very Fast",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C466:FF"
+        },
+        {
+            "Description": "Firey Mario can't shoot fireballs",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B6A7:11"
+        },
+        {
+            "Description": "Flag Always Gives 5000 pts",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "010F:00"
+        },
+        {
+            "Description": "Flashier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "89D0:40"
+        },
+        {
+            "Description": "Flashing with random invincibility",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "AF41:9D:AD"
+        },
+        {
+            "Description": "Flashy. (Literally!)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "89D0:44"
+        },
+        {
+            "Description": "Fly After Jumping",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B453:01:03"
+        },
+        {
+            "Description": "Fly With Button A",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B451:0A:1D\r\nB453:80:03\r\nB454:30:D0"
+        },
+        {
+            "Description": "Fly With Button Combo A + B",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B451:0A:1D\r\nB453:C0:03"
+        },
+        {
+            "Description": "Fly With D-Pad UP",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B451:0B:1D\r\nB453:08:03"
+        },
+        {
+            "Description": "Flying Cheep-Cheeps In 1-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9F07:94"
+        },
+        {
+            "Description": "Freeze Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8F75:B9:99"
+        },
+        {
+            "Description": "Game Boy Mode",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "809B:EA:07\r\n8CD4:17:30"
+        },
+        {
+            "Description": "Get 9 Fireworks instead of 0",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D308:09:FF"
+        },
+        {
+            "Description": "Get 9 Fireworks instead of 0 OR 6",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D306:00:02\r\nD308:09:FF"
+        },
+        {
+            "Description": "Get Random Amount Of Fireworks (0-20)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D2F5:7F:FA\r\nD2F7:4C:C9\r\nD2F8:09:01\r\nD2F9:D3:F0"
+        },
+        {
+            "Description": "Give Clouds, Large And Small Mountains, etc Brick Block Properties",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "94E5:EA:29\r\n94E6:EA:C0\r\n94E9:A0:2A"
+        },
+        {
+            "Description": "Give Clouds, Large And Small Mountains, etc Brick Block Properties",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "94E5:EA:29\r\n94E6:EA:C0\r\n94E9:A0:2A"
+        },
+        {
+            "Description": "Glowing Coin Boxes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A35:F9"
+        },
+        {
+            "Description": "Go Through Enemies And Flowers",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E366:64"
+        },
+        {
+            "Description": "God Mode",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "079F:01"
+        },
+        {
+            "Description": "Goomas Don't Walk Off Edges",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E0E6:0B"
+        },
+        {
+            "Description": "Goombas are flattened",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C227:DC"
+        },
+        {
+            "Description": "Goombas Can Be Kicked Like Koopas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D8D0:DF"
+        },
+        {
+            "Description": "Goombas Go Loco!!!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D014:1C"
+        },
+        {
+            "Description": "Goombas Go Weird When Hit By Fireballs",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EA85:14"
+        },
+        {
+            "Description": "Goombas Have Shells",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8EF7:B5"
+        },
+        {
+            "Description": "Goombas Melt When They Die",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E7CC:55"
+        },
+        {
+            "Description": "Goombas Turn Into Invicible Koopas When You Jump On Them",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D985:19"
+        },
+        {
+            "Description": "Grab a Coin To Change The Level Palette To Castle And Snowy Night Overworld",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A5C:04:06"
+        },
+        {
+            "Description": "Grab a Coin To Change The Level Palette To Night Overworld",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A5C:02:06"
+        },
+        {
+            "Description": "Grab a Coin To Change The Level Palette To Ocean",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A5C:01:06"
+        },
+        {
+            "Description": "Grab a Coin To Change The level Palette To Snowy Day Area",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A5C:09:06"
+        },
+        {
+            "Description": "Grab a Coin To Change The Level Palette To Snowy Night Area",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A5C:0A:06"
+        },
+        {
+            "Description": "Grab a Coin To Change The Level Palette To Underground",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A5C:03:06"
+        },
+        {
+            "Description": "Grab a Coin To Change The Level Palette To Vrown Overworld",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8A5C:0B:06"
+        },
+        {
+            "Description": "Grayscale",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "809B:90"
+        },
+        {
+            "Description": "Green & Black Ground Levels",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8CC9:23"
+        },
+        {
+            "Description": "Green & Blue Ground",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8988:80"
+        },
+        {
+            "Description": "Green Letters",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8808:08"
+        },
+        {
+            "Description": "Green World",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "890A:ED"
+        },
+        {
+            "Description": "Green World",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "892F:0F"
+        },
+        {
+            "Description": "Grey Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "860A:56"
+        },
+        {
+            "Description": "Ground Becomes ? Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "947E:A9:B9\r\n9480:EA:93\r\n947F:C0:D8"
+        },
+        {
+            "Description": "Ground becomes hidden power-up bricks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9480:55"
+        },
+        {
+            "Description": "Ground becomes unbreakable green metal blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9480:33"
+        },
+        {
+            "Description": "Ground Level Music All The Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9107:70"
+        },
+        {
+            "Description": "Ground Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "06AC:BE\r\n06AD:BE"
+        },
+        {
+            "Description": "Ground Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D81C:01"
+        },
+        {
+            "Description": "Ground Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:01:02\r\n922F:FB:FC"
+        },
+        {
+            "Description": "Hammer Bros keep jumping",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C9E5:D0:D6\r\nC9E6:2B:3C"
+        },
+        {
+            "Description": "Hammer Bros never jump",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C9E4:00:2D\r\nE11B:00:08"
+        },
+        {
+            "Description": "Hammer Bros never Jump (left side)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C9E4:00:2D"
+        },
+        {
+            "Description": "Hammer Bros never Jump (right side)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E11B:00:08"
+        },
+        {
+            "Description": "Hat & Overalls Color Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "03C4:00"
+        },
+        {
+            "Description": "Have Fire Mario Suit Always (Can't shoot fire balls)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8600:86"
+        },
+        {
+            "Description": "Helium Filled Goombas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E87D:29"
+        },
+        {
+            "Description": "Hidden 1-Up Block Are Replaced By 1-Up Brick Block",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BDEB:51"
+        },
+        {
+            "Description": "Hidden 1-Up Blocks Are Marked",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8C2F:3D\r\n8C2D:2F"
+        },
+        {
+            "Description": "Hidden 1-Up Mushrooms Can Always Be Found",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9B04:30:F0"
+        },
+        {
+            "Description": "High-Jump",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8E8F:00:4A"
+        },
+        {
+            "Description": "Hit A Fire Flower And Become Small Fire Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B263:A9"
+        },
+        {
+            "Description": "Hit Power Up/Life Block for instant short Star",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC61:08:01\r\nBC62:8D:85\r\nBC63:9F:23\r\nBC64:07:85\r\nBC65:60:14\r\n8000:00"
+        },
+        {
+            "Description": "Hit Power Up/Life Block for instant Star",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC61:23:01\r\nBC62:8D:85\r\nBC63:9F:23\r\nBC64:07:85\r\nBC65:A9:14\r\nBC66:40:A9\r\nBC67:85:03\r\nBC68:FB:8D\r\nBC69:60:9F"
+        },
+        {
+            "Description": "Hitting a wall sends Mario flying in the air",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DF5B:20:4C\r\nDF5C:8B:4C\r\nDF5D:B4:DF"
+        },
+        {
+            "Description": "Hitting the wall hurts mario (facing right)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DF5B:20:4C\r\nDF5C:23:66\r\nDF5D:D9:DF"
+        },
+        {
+            "Description": "Hold A And Press Start On Title Screen To Start On Random World",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "82E1:7F\r\n8108:07"
+        },
+        {
+            "Description": "Hold A And Press Start On Title Screen To Start On World 8",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "82E2:80"
+        },
+        {
+            "Description": "If You Press The \"A\" Button, You Can Position Mario Anywhere On The Screen. If You Don't Press The \"A\" Button, The Screen Won't Scroll",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8E8F:55"
+        },
+        {
+            "Description": "Ignore Collision & Scroll Screen (combine with auto scroll)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "AFAD:00:4D"
+        },
+        {
+            "Description": "Illusion Land",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "89C0:02"
+        },
+        {
+            "Description": "Improve Power Glove Control",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B451:0A:1D\r\nB453:80:03"
+        },
+        {
+            "Description": "In 1-1, The Enemies Have Hammers",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F878:DF"
+        },
+        {
+            "Description": "In-Game Score determines the level layout",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DA12:E7\r\nDA13:00"
+        },
+        {
+            "Description": "Infinite Lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "075A:03"
+        },
+        {
+            "Description": "Infinite Lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "91D9:CD:CE"
+        },
+        {
+            "Description": "Infinite Lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "075A:09"
+        },
+        {
+            "Description": "Infinite Lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "91D9:AD:CE"
+        },
+        {
+            "Description": "Infinite lives for both players",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "91D9:AD"
+        },
+        {
+            "Description": "Infinite Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07FA:09"
+        },
+        {
+            "Description": "Infinite Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0787:12"
+        },
+        {
+            "Description": "Infinite Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0787:0C"
+        },
+        {
+            "Description": "Infinite Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B752:D0:F0"
+        },
+        {
+            "Description": "Invincibility",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B34C:9E:89\r\nEEEC:D0:F0"
+        },
+        {
+            "Description": "Invincibility",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B34C:9E:89\r\nEEF2:00:40"
+        },
+        {
+            "Description": "Invincibility (Starman effect)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D88E:00:06"
+        },
+        {
+            "Description": "Invincibility (You Go Through Everything)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D92D:2A"
+        },
+        {
+            "Description": "Invincibility Star Does Not Bounce, Firepower Plant Moves Like Mushroom Powerups",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC9B:D0:F0"
+        },
+        {
+            "Description": "Invincibility Star Moves Horizontally",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E174:D0:F0"
+        },
+        {
+            "Description": "Invincibility Star Powerup Lasts 1.5x Longer",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D817:35:23"
+        },
+        {
+            "Description": "Invincibility Star Powerup Lasts 2x Longer",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D817:46:23"
+        },
+        {
+            "Description": "Invincibility Star Powerup Lasts 3x Longer",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D817:69:23"
+        },
+        {
+            "Description": "Invincibility Star Stay's Put",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC9F:F0:D0"
+        },
+        {
+            "Description": "Invincibility Stars Give Extra Live Instead",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D814:D0:F0"
+        },
+        {
+            "Description": "Invincibility! Mario Walks Right Thru Enemies. (this Code Is Completely Different Than My SSASSA Invincibility Code)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D863:8B"
+        },
+        {
+            "Description": "Invincible & Pause Time On Hit/Shroom",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D949:59\r\nD95B:EA:86\r\nD95C:EA:FC"
+        },
+        {
+            "Description": "Invincible (Kill Enemies On Contact)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "079F:24"
+        },
+        {
+            "Description": "Invincible (Kill Enemies On Contact)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "079F:18"
+        },
+        {
+            "Description": "Invincible (Walk Through Enemies)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "079E:06"
+        },
+        {
+            "Description": "Invincible (Walk Through Enemies)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "079E:06"
+        },
+        {
+            "Description": "Invincible Except To Pirahna Plants And Pits",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D6A6:11"
+        },
+        {
+            "Description": "Invisible Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "918D:1D"
+        },
+        {
+            "Description": "Invisible Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F248:59"
+        },
+        {
+            "Description": "Invisible mario and 8,000 points on each enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D8C5:10"
+        },
+        {
+            "Description": "Items That Were Worth 1,000 Points, Are Now Worth 1,000,000,000 Points!!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "876B:FF"
+        },
+        {
+            "Description": "Jump 'til Release \"A\" Walking Start",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B426:00"
+        },
+        {
+            "Description": "Jump And You Won't Come Down",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DD14:E5"
+        },
+        {
+            "Description": "Jump As High As You Want",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B428:00"
+        },
+        {
+            "Description": "Jump As High As You Want!  Works While Standing, Running, Or Turbo Running!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B4E6:08"
+        },
+        {
+            "Description": "Jump Like You're Crouching",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F004:F0:D0"
+        },
+        {
+            "Description": "Jump Like You're Swimming",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EFFD:F0:D0"
+        },
+        {
+            "Description": "Jump Through Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0754:02"
+        },
+        {
+            "Description": "Jump Through Blocks, etc Instead Of Hitting",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "82F0:54:57\r\n917E:54:57\r\n926D:54:57"
+        },
+        {
+            "Description": "Jump Through Blocks, etc Instead Of Hitting (Only On First Life)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9062:02:01"
+        },
+        {
+            "Description": "Jumping makes no sound",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B519:01:80"
+        },
+        {
+            "Description": "Jumping makes random sound",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B518:A5:A9\r\nB519:09:80"
+        },
+        {
+            "Description": "Jumping On An Enemy Gives You Points, But Does Not Kill Them",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E084:D0:F0"
+        },
+        {
+            "Description": "Jumping On Enemies Are Worth 1000 Points",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D994:F0:D0"
+        },
+        {
+            "Description": "Jungle & Ice World",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8999:B5"
+        },
+        {
+            "Description": "Just Plain Weird",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8083:09"
+        },
+        {
+            "Description": "Kick Koopa Instantly & Goombas do not hurt",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D8CC:00:2C"
+        },
+        {
+            "Description": "Kicked Shells Move Slowly",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DA06:03:01"
+        },
+        {
+            "Description": "Kicked Shells Move Slowly (fixed)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D8DE:CA:05\r\nD8DF:F2:DA\r\nF2CA:A0:FF\r\nF2CB:03:FF\r\nF2CC:4C:FF\r\nF2CD:07:FF\r\nF2CE:DA:FF"
+        },
+        {
+            "Description": "Kicked Shells Move Very Quickly",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DA06:9A:01"
+        },
+        {
+            "Description": "Kill Enemies Upon Touching",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D88D:F6"
+        },
+        {
+            "Description": "Kill Enemies with a Jump",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D995:00:1D"
+        },
+        {
+            "Description": "Killing Enemies Gives No Points",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DA12:7F"
+        },
+        {
+            "Description": "Killing enemies scrambles the stage",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8509:33"
+        },
+        {
+            "Description": "King 7 lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "883E:3B"
+        },
+        {
+            "Description": "Koopa Kode",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C71D:8F"
+        },
+        {
+            "Description": "Koopa Mutiny! (1/3)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EE17:FC\r\nEE18:A5\r\nEE19:A6\r\nEE1A:A7\r\nEE9B:A8\r\nEE1C:A9\r\nEE1D:85\r\nEE1E:85\r\nEE1F:FC\r\nEE20:A0\r\nEE21:A1\r\nEE22:A2\r\nEE23:A3\r\nEE24:A4\r\nEE25:85\r\nEE26:85\r\nEE27:FC\r\nEE28:A5\r\nEE29:A6\r\nEE2A:A7\r\nEE2B:A8\r\nEE2C:A9\r\nEE2D:85\r\nEE2E:85\r\nEE2F:FC\r\nEE30:A0\r\nEE31:A1\r\nEE32:A2\r\nEE33:A3\r\nEE34:A4\r\nEE35:85\r\nEE36:85\r\nEE37:FC\r\nEE38:A0\r\nEE39:A1\r\nEE3A:A2\r\nEE3B:A3\r\nEE3C:A4\r\nEE3D:85\r\nEE3E:85\r\nEE3F:FC\r\nEE40:A0\r\nEE41:A1\r\nEE42:A2\r\nEE43:A3\r\nEE44:A4\r\nEE45:85\r\nEE46:85\r\nEE47:FC\r\nEE48:A5\r\nEE49:A6\r\nEE4A:A7\r\nEE4B:A8\r\nEE4C:A9\r\nEE4D:85\r\nEE46:85\r\nEE4F:FC\r\nEE50:A0\r\nEE51:A1\r\nEE52:A2\r\nEE53:A3\r\nEE54:A4\r\nEE55:85"
+        },
+        {
+            "Description": "Koopa Mutiny! (2/3)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EE56:85\r\nEE57:FC\r\nEE58:A5\r\nEE59:A6\r\nEE5A:A7\r\nEE5B:A8\r\nEE5C:A9\r\nEE5D:85\r\nEE5E:85\r\nEE5F:FC\r\nEE60:A0\r\nEE61:A1\r\nEE62:A2\r\nEE63:A3\r\nEE64:A4\r\nEE65:85\r\nEE66:85\r\nEE69:FC\r\nEE6A:A5\r\nEE6B:A6\r\nEE6C:A7\r\nEE6D:A8\r\nEE6E:A8\r\nEE6F:FC\r\nEE70:A0\r\nEE71:A1\r\nEE72:A2\r\nEE73:A3\r\nEE74:A4\r\nEE75:85\r\nEE76:85\r\nEE7B:AE\r\nEE7C:AF\r\nEE7D:B0\r\nEE7E:B1\r\nEE83:AA\r\nEE84:AB\r\nEE85:AC\r\nEE86:AD\r\nEE8B:AA\r\nEE8C:AB\r\nEE8D:AC\r\nEE8E:AD\r\nEE93:AE\r\nEE94:AF\r\nEE95:B0\r\nEE96:B1\r\nEE9B:AE\r\nEE9C:AF\r\nEE9D:B0\r\nEE9E:B1\r\nEEA3:AA\r\nEEA4:AB\r\nEEA5:AC\r\nEEA6:AD\r\nEEAB:AA\r\nEEAC:AB\r\nEEAD:AC\r\nEEAE:AD\r\nEEB3:AE\r\nEEB4:AF\r\nEEB5:B0\r\nEEB6:B1"
+        },
+        {
+            "Description": "Koopa Mutiny! (3/3)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EEBB:AA\r\nEEBC:AB\r\nEEBD:AC\r\nEEBE:AD\r\nEEC3:AE\r\nEEC4:AF\r\nEEC5:B0\r\nEEC6:B1\r\nEECB:AE\r\nEECC:AE\r\nEECD:B0\r\nEECE:B0\r\nEED3:AE\r\nEED4:AF\r\nEED5:B0\r\nEED6:B0\r\nEED9:FC\r\nEEDA:A5\r\nEEDB:A6\r\nEEDC:A7\r\nEEDD:AC\r\nEEDE:AC\r\nEEDF:FC\r\nEEE0:A5\r\nEEE1:A6\r\nEEE2:A7\r\nEEE3:A8\r\nEEE4:A8\r\nEEE5:85\r\nEEE6:85\r\nEEE7:85\r\nEEE8:B0"
+        },
+        {
+            "Description": "Lakitu does not throw spinies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C3E6:60:A5"
+        },
+        {
+            "Description": "Lakitu In 1-1, Toad In 1-2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9C25:5A"
+        },
+        {
+            "Description": "Lakitu On Ground In 1-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9F07:91"
+        },
+        {
+            "Description": "Landscape & Background Are Hidden Experts Only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "88B8:60:84"
+        },
+        {
+            "Description": "Landscape Feature Replacement: Brick Structures #1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9608:A9:A5\r\n9609:20:00"
+        },
+        {
+            "Description": "Landscape Feature Replacement: Brick Structures #2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9608:A9:A5\r\n9609:50:00"
+        },
+        {
+            "Description": "Landscape Feature Replacement: Mushroom Platforms",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9608:A9:A5\r\n9609:10:00"
+        },
+        {
+            "Description": "Less Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C190:F0:D0"
+        },
+        {
+            "Description": "Level Select Code!!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F\r\n908A:07"
+        },
+        {
+            "Description": "Level Text Modifier (i.e. 1-1, 1-2)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "075C:00"
+        },
+        {
+            "Description": "Levels Are Green",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "890A:CC"
+        },
+        {
+            "Description": "Little Mario Wears Fire Suit, Fire Mario Wears Normal Suit",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8602:F0:D0"
+        },
+        {
+            "Description": "Lives Screen Shows a Screen Shot of the Stage",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "858B:69:20"
+        },
+        {
+            "Description": "Load Random Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1F1:A5:B1\r\nC1F2:F7:E9\r\nC1F4:33:3F"
+        },
+        {
+            "Description": "Look Like Luigi Until You Get Firepower",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "85F9:D0:F0"
+        },
+        {
+            "Description": "Loop Screen Area (not enemies)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9589:4C:EE\r\n958A:8F:2C\r\n958B:95:07"
+        },
+        {
+            "Description": "Lots Of Time And Invincibility!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9189:FF"
+        },
+        {
+            "Description": "Many Item/Coin Boxes Replaced With Powerups",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "95F1:A9:B1\r\n95F2:00:E7"
+        },
+        {
+            "Description": "Mario & Enemies Are Weird",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BF30:DC"
+        },
+        {
+            "Description": "Mario Always Walks Crouched Down",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F00F:C6"
+        },
+        {
+            "Description": "Mario And Luigi Can Jump In Midair",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B48D:10"
+        },
+        {
+            "Description": "Mario Can Float For A Very Long Time. You Have To Press And Hold The Jump Button For This Code To Work Right. Only Works  From A Standing Start. (This Is Just A Simple Modification Of A Galoob Code)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B42B:01"
+        },
+        {
+            "Description": "Mario Can Jump Higher When Walking, Running, Or Turbo Running! Also, He Jumps Further (only When Normal Running)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8E8F:00"
+        },
+        {
+            "Description": "Mario Can Swim Everywhere, And You Start Some Worlds About 1/2 Way Thru",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9149:08"
+        },
+        {
+            "Description": "Mario Can't Walk!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B363:98"
+        },
+        {
+            "Description": "Mario Flies Away Slowly When You Jump",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B42B:00"
+        },
+        {
+            "Description": "Mario Has a Weird Jump Descent (Slightly Slower; Affects Enemies As Well)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C00F:A9:A5"
+        },
+        {
+            "Description": "Mario Has Clones Going Vertically",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EFE8:06"
+        },
+        {
+            "Description": "Mario Has Semi Lunar Descent.  This Means That When You Jump, You Float Back To The Ground Instead Of Just Droping. This Code Works For Standing, Running, Or Turbo Running",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B4E7:04"
+        },
+        {
+            "Description": "Mario Has Variable Jump Heights. Sometimes He Jumps High, Sometimes Low",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B4E7:07"
+        },
+        {
+            "Description": "Mario is a Cheep Cheep",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0033:01\r\n0205:FC\r\n0209:FC\r\n020D:B2\r\n0211:B3\r\n0215:B4\r\n0219:B5\r\n021D:FC\r\n0221:FC\r\n03C4:01\r\n0704:01"
+        },
+        {
+            "Description": "Mario Is Always Swimming",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9149:01:00"
+        },
+        {
+            "Description": "Mario Is Drunk!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "80D1:DD\r\n80CD:09"
+        },
+        {
+            "Description": "Mario Is The Only One Who Can Move!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E105:08"
+        },
+        {
+            "Description": "Mario legs move faster",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0700:28"
+        },
+        {
+            "Description": "Mario Looks Like He's Running To The Bathroom",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F076:8F"
+        },
+        {
+            "Description": "Mario Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0756:00"
+        },
+        {
+            "Description": "Mario Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0754:00\r\n0756:00"
+        },
+        {
+            "Description": "Mario Moves",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BF43:D4"
+        },
+        {
+            "Description": "Mario Skates Like Gumby",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F06F:E6"
+        },
+        {
+            "Description": "Mario Starts Out Swimming",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "946C:BF"
+        },
+        {
+            "Description": "Mario Swims Instead Of Walking In All Blue Background Worlds",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "943C:FD"
+        },
+        {
+            "Description": "Mario Turns Big When He Walks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F03F:E6"
+        },
+        {
+            "Description": "Mario Turns Into The Invisible Man. This Code Works On Both Versions But Does Different Things",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8EFF:52"
+        },
+        {
+            "Description": "Mario Walks Past Castle At End Of 1-1 And Keeps On Going Forever (this Is The First Code That I Ever Made For SMB. WOW! :-))",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "986D:50"
+        },
+        {
+            "Description": "Mario Walks Right Thru Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D863:83"
+        },
+        {
+            "Description": "Mario Won't stop walking/running",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B5D0:0A:00\r\nB5DC:30:90"
+        },
+        {
+            "Description": "Mario's Missing Parts",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "03D0:00"
+        },
+        {
+            "Description": "Mario/Luigi Don't Die When Timer Reaches 0",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B772:24:F0"
+        },
+        {
+            "Description": "Max High Score (Billions)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07D8:09"
+        },
+        {
+            "Description": "Max High Score (Hundred Thousands)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0314:09"
+        },
+        {
+            "Description": "Max High Score (Hundreds)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07DB:09"
+        },
+        {
+            "Description": "Max High Score (Hundreds)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0317:09"
+        },
+        {
+            "Description": "Max High Score (Millions)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07D9:09"
+        },
+        {
+            "Description": "Max High Score (Ones)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0319:09"
+        },
+        {
+            "Description": "Max High Score (Ten Thousands)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0315:09"
+        },
+        {
+            "Description": "Max High Score (Tens)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07DC:09"
+        },
+        {
+            "Description": "Max High Score (Tens)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0318:09"
+        },
+        {
+            "Description": "Max High Score (Thousands)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07DA:09"
+        },
+        {
+            "Description": "Max High Score (Thousands)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0316:09"
+        },
+        {
+            "Description": "Max High Score (Trillions)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "07D7:09"
+        },
+        {
+            "Description": "Mega-jump from a standing start only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B424:10"
+        },
+        {
+            "Description": "Mega-jump from a standing start only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B424:10:20"
+        },
+        {
+            "Description": "Mega-jump from running only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B426:10"
+        },
+        {
+            "Description": "Mega-jump from running only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B426:10:1E"
+        },
+        {
+            "Description": "Mega-jump from turbo running only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B428:04"
+        },
+        {
+            "Description": "Mega-jump from turbo running only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B428:04:28"
+        },
+        {
+            "Description": "Messed Up Jumping Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EE1E:98"
+        },
+        {
+            "Description": "Mix Between Normal And Swimming Physics In Water Levels",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B532:00\r\nB508:50\r\nB4FE:50\r\nB4DA:50"
+        },
+        {
+            "Description": "Mixed Up Colors",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "89A0:11"
+        },
+        {
+            "Description": "Moldy Land",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8906:5D"
+        },
+        {
+            "Description": "Moon Gravity from a running start",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B42D:07"
+        },
+        {
+            "Description": "Moon Gravity from a running start",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B42D:07:60"
+        },
+        {
+            "Description": "Moon Gravity from a standing start",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B42B:07"
+        },
+        {
+            "Description": "Moon Gravity from a standing start",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B42B:07:70"
+        },
+        {
+            "Description": "Moon Gravity from turbo running only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B42F:07"
+        },
+        {
+            "Description": "Moon Gravity from turbo running only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B42F:07:90"
+        },
+        {
+            "Description": "Moon Gravity When Jumping",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B4B9:90\r\nB437:FD"
+        },
+        {
+            "Description": "Moon-Jump",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B4E6:08:B4"
+        },
+        {
+            "Description": "More Cool Colors",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "AECE:DC"
+        },
+        {
+            "Description": "More Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C746:44"
+        },
+        {
+            "Description": "More New Colors. (Works Like The POSTON Code, But With Different Colors.)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EFD1:98"
+        },
+        {
+            "Description": "Most Enemies Are Frozen!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BF30:00"
+        },
+        {
+            "Description": "Most Enemies Are Gone",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D6B5:56"
+        },
+        {
+            "Description": "Most Enemies Are Invisible, But They Die  When You Touch Them",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E081:8C"
+        },
+        {
+            "Description": "Mostly No Pits",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9B9B:D0:F0"
+        },
+        {
+            "Description": "Mountains Overhead Replaces Scenary",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9429:A8:AA"
+        },
+        {
+            "Description": "Move Left And Mario Teleports All The Way To The Left",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BF47:A9"
+        },
+        {
+            "Description": "Multi Jump (Jump In Air)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B493:00"
+        },
+        {
+            "Description": "Multi-Jump",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B48B:85:A5"
+        },
+        {
+            "Description": "Multiple Coin Blocks Act As Standard Coin Blocks And Give Only 1 Coin",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BD39:BD:AD"
+        },
+        {
+            "Description": "Multiple Coin Blocks Give Infinite Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BD39:8D:AD"
+        },
+        {
+            "Description": "Mushroom And Fire Flower Powerups Also Give Invincibility Star Powerup",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D811:00:0E\r\nD81F:EA:60"
+        },
+        {
+            "Description": "Mushroom Is A Different Color",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E6E6:11"
+        },
+        {
+            "Description": "Mushroom,1up,flower and star gone up and back on floor.",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BCC8:04"
+        },
+        {
+            "Description": "Mushrooms And Start LUG (Pun Intended!) Around",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BCC3:33"
+        },
+        {
+            "Description": "Mushrooms Don't Move",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BCC3:3B"
+        },
+        {
+            "Description": "Mushrooms Fly Away",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E7F3:30"
+        },
+        {
+            "Description": "Mushrooms Make You Invincible!!!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BDD3:33"
+        },
+        {
+            "Description": "Mushrooms Worth Fire Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D841:02:01"
+        },
+        {
+            "Description": "Music Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "00F4:00"
+        },
+        {
+            "Description": "Music Speed Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "00F0:18"
+        },
+        {
+            "Description": "Mute Area & Star Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90ED:60:AD\r\nD81C:80:40"
+        },
+        {
+            "Description": "Mute Area Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90ED:60:AD"
+        },
+        {
+            "Description": "Mute the \"Castle\" Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EA:00:08"
+        },
+        {
+            "Description": "Mute the \"Ground\" Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E8:00:01"
+        },
+        {
+            "Description": "Mute the \"Pipe Intro Sequence\" Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EB:00:20"
+        },
+        {
+            "Description": "Mute the \"Sky/Clouds\" Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EB:00:10"
+        },
+        {
+            "Description": "Mute the \"Underground\" Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E9:00:04"
+        },
+        {
+            "Description": "Mute the \"Underwater\" Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E7:00:02"
+        },
+        {
+            "Description": "New Colors",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8981:80"
+        },
+        {
+            "Description": "New Jumping Effects",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BFF7:B8"
+        },
+        {
+            "Description": "Night Mode",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "80EE:58:97"
+        },
+        {
+            "Description": "No Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C14B:F0:D0"
+        },
+        {
+            "Description": "No Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1D0:28"
+        },
+        {
+            "Description": "No Enemies (Alt)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1E3:D0:F0"
+        },
+        {
+            "Description": "No hammers (bros & Bowser)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C9F3:F0:AC\r\nC9F4:15:CC"
+        },
+        {
+            "Description": "No New Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D81C:00"
+        },
+        {
+            "Description": "No Sound When You Jump And Weird Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F38B:56"
+        },
+        {
+            "Description": "No Title Screen, Red Block?",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8E99:B5"
+        },
+        {
+            "Description": "Normal Castle Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E8:08"
+        },
+        {
+            "Description": "Normal Run = Turbo-Speed",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B444:20"
+        },
+        {
+            "Description": "Normal Underground Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E8:04"
+        },
+        {
+            "Description": "Normal Water",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E8:02"
+        },
+        {
+            "Description": "Numbers Galore!!!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8902:ED"
+        },
+        {
+            "Description": "Object Macro Extension Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9BC5:A9:B1\r\nC609:08"
+        },
+        {
+            "Description": "Objects Are Set Right Above The Ground",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9BBE:A9:B1\r\n9BBF:19:E7"
+        },
+        {
+            "Description": "Once You Get A Mushroom, You Are Protected From Dying From Enemies (Start Out Small)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D936:AD"
+        },
+        {
+            "Description": "Once You Turn Into Fire Mario, You Will Always Be Able To Shoot Fireballs, Even If You Turn Small Again (until You Die). Also, If You Touch An Enemy, It Will Make You Power-up!! (On Some Emulator ROMs, The Code Will Make You Invincible.)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D92C:09"
+        },
+        {
+            "Description": "One Hit Kill Bowser",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D760:00:62"
+        },
+        {
+            "Description": "Orange and Red Ground Levels",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8CC9:14"
+        },
+        {
+            "Description": "Orange Slice Thru Mario's Leg When He Jumps",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EE9E:99"
+        },
+        {
+            "Description": "Outside Backgrounds Are Present In Underground Places",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9411:30:F0"
+        },
+        {
+            "Description": "Paper Mario Mode",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F2B7:05:08"
+        },
+        {
+            "Description": "Pink and Black & Green Ground Levels",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8CC9:21"
+        },
+        {
+            "Description": "Pipe Base are question blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9930:A9:B9\r\n9931:C0:DF\r\n9932:EA:98"
+        },
+        {
+            "Description": "Pipe Intro Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D81C:20"
+        },
+        {
+            "Description": "Pipe Intro Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:20:02\r\n922F:FB:FC"
+        },
+        {
+            "Description": "Pipe World (the floor is half pipes)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9484:44:F0\r\n9487:89:88"
+        },
+        {
+            "Description": "Pipes Only Show The Top Portion",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9930:55"
+        },
+        {
+            "Description": "Pipes You Can't Go Down Contain Piranha Plants",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "98F9:00"
+        },
+        {
+            "Description": "Play As Game Boy Mario (everything Is Black",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "809B:87"
+        },
+        {
+            "Description": "Play as Luigi",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "85F9:A9:F0\r\n8860:72:7A\r\n8865:72:53\r\n841C:5A:53"
+        },
+        {
+            "Description": "Play At Night",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "80EE:58"
+        },
+        {
+            "Description": "Play unused Game Over variation everywhere",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F358:12:00\r\nF357:29:A9"
+        },
+        {
+            "Description": "Player Can Swim Higher",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B50B:FE:00"
+        },
+        {
+            "Description": "Plays Water Music In Pipe Intro Scene Instead Of Its Original Music.",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90F9:36"
+        },
+        {
+            "Description": "Pogo-Stick Mario And Luigi (You Can Only Move By Jumping)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8000:00\r\nB363:4C:20"
+        },
+        {
+            "Description": "Power Down To Big Mario After Getting Hit As Fiery Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D936:CE:8D\r\nB256:56:0B\r\nD838:4C:47\r\nD84A:60:48\r\nD84B:B2:D9"
+        },
+        {
+            "Description": "Power Up On Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D877:0C"
+        },
+        {
+            "Description": "Power UP While Walking",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8E9F:4A:9F"
+        },
+        {
+            "Description": "Power Ups Don't Go Away",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D800:41"
+        },
+        {
+            "Description": "Power Ups Don't Go Away So You Can Get a Fire Flower On a Mushroom",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D800:41"
+        },
+        {
+            "Description": "Power Ups Give 1-Ups As Well",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D804:91"
+        },
+        {
+            "Description": "Power-Up Mushrooms Instead Of Fire Flowers",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC73:11"
+        },
+        {
+            "Description": "Power-Ups = Invincibility; 1-Up Mushrooms = Fiery Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D815:11\r\nD810:11"
+        },
+        {
+            "Description": "Power-ups Give 1Ups",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0115:0B"
+        },
+        {
+            "Description": "Powerups Change Palette",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC60:AD:A9\r\nBC61:FA:01\r\nBC62:07:85\r\nBC63:8D:23\r\nBC64:73:85\r\nBC65:07:14\r\nBC66:60:A9"
+        },
+        {
+            "Description": "Powerups Don't Fall",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DFEC:D0:F0"
+        },
+        {
+            "Description": "Powerups Don't Move",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC93:F0:D0"
+        },
+        {
+            "Description": "Powerups Keep Rising",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BCC1:50:90"
+        },
+        {
+            "Description": "Powerups Move Slower After Bouncing Off Of An Object",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E135:F0:D0"
+        },
+        {
+            "Description": "Press DOWN Anywhere To Enter Sub Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DEEE:A9:A5\r\nDEEF:11:00\r\nDEF4:A9:A5\r\nDEF5:10:01"
+        },
+        {
+            "Description": "Press Down To Enter a Pipe Anywhere *UPDATED* (READ NOTE)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DEF2:F0:D0\r\nDEF8:F0:D0\r\n9606:A5:85"
+        },
+        {
+            "Description": "Press Start to Climb to next area",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "81B0:4C:AD\r\n81B1:84:76\r\n81B2:DE:07"
+        },
+        {
+            "Description": "Press Start to Complete Current World",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "81B7:A9:49\r\n81B8:02:01\r\n81B9:8D:09\r\n81BA:70:80\r\n81BB:07:D0\r\n81BC:EA:05\r\n81B5:24:84"
+        },
+        {
+            "Description": "Press START To End Level",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "81B0:4C:AD\r\n81B1:FD:76\r\n81B2:B2:07"
+        },
+        {
+            "Description": "Press Start to End Level (skip bad levels)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "81B0:4C:AD\r\n81B1:FD:76\r\n81B2:B2:07\r\n8193:00:31\r\n818C:00:38"
+        },
+        {
+            "Description": "Press Start to Hurt/Kill Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "81B0:4C:AD\r\n81B1:23:76\r\n81B2:D9:07"
+        },
+        {
+            "Description": "Puzzle Rectangle Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EFD1:11"
+        },
+        {
+            "Description": "Random Background (update on hit/flower)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DA11:8D:9D\r\nDA12:44:10\r\nDA13:07:01\r\nD7BA:A5:A9\r\nD7BB:09:01\r\nD803:A5:A9\r\nD804:86:06\r\nD9DC:7F:84\r\nD9DD:07:04"
+        },
+        {
+            "Description": "Random Castle Levels with Water Sprites",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9C0C:A9:2A\r\n9C0D:01:2A"
+        },
+        {
+            "Description": "Random Levels & All Water Themed",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9C0C:A9:2A\r\n9C0D:00:2A"
+        },
+        {
+            "Description": "Rather Skippy",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "AF92:11"
+        },
+        {
+            "Description": "Receive An Extra Life And Invincibility Star Powerup Every 10 Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:0A:64\r\nBC1E:20:A9\r\nBC1F:16:40\r\nBC20:D8:85\r\nBC21:EA:FE"
+        },
+        {
+            "Description": "Receive An Extra Life And Invincibility Star Powerup Every 25 Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:19:64\r\nBC1E:20:A9\r\nBC1F:16:40\r\nBC20:D8:85\r\nBC21:EA:FE"
+        },
+        {
+            "Description": "Receive An Extra Life And Invincibility Star Powerup Every 50 Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:32:64\r\nBC1E:20:A9\r\nBC1F:16:40\r\nBC20:D8:85\r\nBC21:EA:FE"
+        },
+        {
+            "Description": "Receive An Extra Life And Invincibility Star Powerup Every 75 Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:4B:64\r\nBC1E:20:A9\r\nBC1F:16:40\r\nBC20:D8:85\r\nBC21:EA:FE"
+        },
+        {
+            "Description": "Red & Black Ground Levels",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8CC9:76"
+        },
+        {
+            "Description": "Red Koopas don't fall from walking or running off platforms, pipes or blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E0E2:C0:B5"
+        },
+        {
+            "Description": "Red Koopas Don't Fall From Walking Or Running Off Platforms, Pipes Or Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E0E2:C0:B5"
+        },
+        {
+            "Description": "Red Koopas don't fall from walking or running off platforms, pipes or blocks (Shell will not fall)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E0E2:10:B5"
+        },
+        {
+            "Description": "Red, White & Green Ground Levels",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8CC9:10"
+        },
+        {
+            "Description": "Remove Frame Rule",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8106:00:07"
+        },
+        {
+            "Description": "Replace All Enemies After Hardmode (with Bloobers)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1FE:13:06\r\nC1FF:F0:D0\r\nC1F6:3C:37\r\nC207:07:02"
+        },
+        {
+            "Description": "Replace All Enemies After Hardmode (with Hammer Bros.)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1FE:13:06\r\nC1FF:F0:D0\r\nC1F6:3C:37\r\nC207:05:02"
+        },
+        {
+            "Description": "Replace All Enemies After Hardmode (with Red Koopa Troopa)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1FE:13:06\r\nC1FF:F0:D0\r\nC1F6:3C:37\r\nC207:03:02"
+        },
+        {
+            "Description": "Replace bowser's bridge, with axes",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9A00:C5:89"
+        },
+        {
+            "Description": "Replace Goomba with Toad",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E8B3:06:35"
+        },
+        {
+            "Description": "Replace Peach with Toad",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EA19:00:1D"
+        },
+        {
+            "Description": "Replace the Castle Music with Ground Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EA:01:08"
+        },
+        {
+            "Description": "Replace the Castle Music with Pipe Intro Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EA:20:08"
+        },
+        {
+            "Description": "Replace the Castle Music with Sky/Clouds Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EA:10:08"
+        },
+        {
+            "Description": "Replace the Castle Music with Underground Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EA:04:08"
+        },
+        {
+            "Description": "Replace the Castle Music with Underwater Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EA:02:08"
+        },
+        {
+            "Description": "Replace the Ground Music with Castle Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E8:08:01"
+        },
+        {
+            "Description": "Replace the Ground Music with Pipe Intro Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E8:20:01"
+        },
+        {
+            "Description": "Replace the Ground Music with Underground Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E8:04:01"
+        },
+        {
+            "Description": "Replace the Ground Music with Underwater Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E8:02:01"
+        },
+        {
+            "Description": "Replace the Pipe Intro Music with Castle Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EB:08:20"
+        },
+        {
+            "Description": "Replace the Pipe Intro Music with Sky/Clouds Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EB:10:20"
+        },
+        {
+            "Description": "Replace the Pipe Intro Music with Underground Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EB:04:20"
+        },
+        {
+            "Description": "Replace the Pipe Intro Music with Underwater Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EB:02:20"
+        },
+        {
+            "Description": "Replace the Sky/Clouds Music with Castle Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EB:08:10"
+        },
+        {
+            "Description": "Replace the Sky/Clouds Music with Ground Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EB:01:10"
+        },
+        {
+            "Description": "Replace the Starman/Clouds Music with Pipe Intro Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EB:20:10"
+        },
+        {
+            "Description": "Replace the Starman/Clouds Music with Underground Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EB:04:10"
+        },
+        {
+            "Description": "Replace the Starman/Clouds Music with Underwater Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90EB:02:10"
+        },
+        {
+            "Description": "Replace the Underground Music with Pipe Intro Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E9:20:04"
+        },
+        {
+            "Description": "Replace the Underwater Music with Castle Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E7:08:02"
+        },
+        {
+            "Description": "Replace the Underwater Music with Ground Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E7:04:02"
+        },
+        {
+            "Description": "Replace the Underwater Music with Pipe Intro Sequence Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E7:20:02"
+        },
+        {
+            "Description": "Replace the Underwater Music with Starman/Clouds Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E7:10:02"
+        },
+        {
+            "Description": "Replace the Underwater Music with Underground Music While in Their Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E7:04:02"
+        },
+        {
+            "Description": "Replace Toad with Goomba Sprite",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E8BD:06:15"
+        },
+        {
+            "Description": "Replace Toad with Hammer Bro",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E8BD:05:15"
+        },
+        {
+            "Description": "Replace Toad with Peach",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EA17:00:07"
+        },
+        {
+            "Description": "Replace Toad with Piranha Plant",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E8BD:0D:15"
+        },
+        {
+            "Description": "Restore World 6-3's Color Palette",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "85CE:02:04"
+        },
+        {
+            "Description": "Revert To Super Mario After Being Hit As Fire Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D936:CE:8D\r\nB260:4C:AD\r\nB261:45:54\r\nB262:FC:07\r\nFC45:AD:82\r\nFC46:56:2C\r\nFC47:07:04\r\nFC48:F0:04\r\nFC49:05:22\r\nFC4A:AD:04\r\nFC4B:54:04\r\nFC4C:07:84\r\nFC4D:F0:1C\r\nFC4E:03:87\r\nFC4F:4C:26\r\nFC50:63:2A\r\nFC51:B2:26\r\nFC52:8D:84\r\nFC53:0B:24\r\nFC54:07:28\r\nFC55:A9:24\r\nFC56:01:80\r\nFC57:85:22\r\nFC58:1D:00\r\nFC59:A9:9C\r\nFC5A:C9:05\r\nFC5B:8D:94\r\nFC5C:47:05\r\nFC5D:07:0D\r\nFC5E:60:9F\r\nFC5F:00:1E\r\nFC60:00:9C\r\nFC61:00:98\r\nFC62:00:9D\r\nFC63:00:82\r\nFC64:00:22\r\nFC65:00:04\r\nFC66:00:04\r\nFC67:00:1C\r\nFC68:00:04\r\nFC69:00:04\r\nFC6A:00:84\r\nFC6B:00:14\r\nFC6C:00:86\r\nFC6D:00:1E\r\nFC6E:00:80\r\nFC6F:00:16\r\nFC70:00:80\r\nFC71:00:14\r\nF90E:4B:59\r\nF911:4B:59"
+        },
+        {
+            "Description": "Same As Above But With More Weird Crap",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8998:91"
+        },
+        {
+            "Description": "Same As Above Two Codes But With Different Stuff",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "89A8:A2"
+        },
+        {
+            "Description": "Same As Default Value",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D81C:10"
+        },
+        {
+            "Description": "Scenes Change When You Move Left",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "AF86:00"
+        },
+        {
+            "Description": "Screen is slow to scroll",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "AFB8:BD"
+        },
+        {
+            "Description": "Scrolling Always Enabled",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0732:00"
+        },
+        {
+            "Description": "Scrolling Always Enabled",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0723:00"
+        },
+        {
+            "Description": "Scrolling Always Enabled",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9712:AD:8D"
+        },
+        {
+            "Description": "Shadow Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "860E:41"
+        },
+        {
+            "Description": "Shoot A Fireball And The Graphics Will Change",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B6CB:81"
+        },
+        {
+            "Description": "Show Hidden Blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BDEB:51:60\r\nBDEA:51:5F"
+        },
+        {
+            "Description": "Silence",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D81C:80"
+        },
+        {
+            "Description": "Silence",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:80:02"
+        },
+        {
+            "Description": "Similar To Above",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D92D:09"
+        },
+        {
+            "Description": "Similar To Above Code",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B4E7:01"
+        },
+        {
+            "Description": "Skip Level Ending Sequence",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B899:4C:AC\r\nB89A:FD:0F\r\nB89B:B2:01"
+        },
+        {
+            "Description": "Sliced & Diced Land",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8900:5D"
+        },
+        {
+            "Description": "Sliced-in Half Sprites And Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F2B7:09:08"
+        },
+        {
+            "Description": "Sliding Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F088:10"
+        },
+        {
+            "Description": "Slightly Slower Fireballs",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B687:30:40"
+        },
+        {
+            "Description": "Slow Fireballs",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B687:10:40"
+        },
+        {
+            "Description": "Slow Mario. Enemies Can't Move",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BF30:F1"
+        },
+        {
+            "Description": "Slow-Mo Game",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9CAC:FC"
+        },
+        {
+            "Description": "Small Mario Can Break Blocks, Big Mario Can't",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BCF4:56\r\nBD15:56"
+        },
+        {
+            "Description": "Small Mario/Luigi Can Break Bricks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BCF7:00:02\r\nBD17:A0:D0\r\nBD18:00:01"
+        },
+        {
+            "Description": "Soinc speed",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B5F2:10"
+        },
+        {
+            "Description": "Some New Worlds.  You Get To Swim In Most Of Them",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9C0C:3F"
+        },
+        {
+            "Description": "Some Powerups Don't Move",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC97:D0:F0"
+        },
+        {
+            "Description": "Speed Modifier",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0456:18"
+        },
+        {
+            "Description": "Split Numbers",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8546:A1"
+        },
+        {
+            "Description": "Spring Autolaunches Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DECF:F4:F9"
+        },
+        {
+            "Description": "Spring Super Autolaunches Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DECF:F0:F9"
+        },
+        {
+            "Description": "Sprite Palette 1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F2A1:03:04"
+        },
+        {
+            "Description": "Sprite Palette 2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F2A1:08:04"
+        },
+        {
+            "Description": "Star Man Music All The Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9107:1E"
+        },
+        {
+            "Description": "Star music plays silence",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D81C:80:40"
+        },
+        {
+            "Description": "Start As Fiery Mario And Invincibility Power-Ups!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:56\r\n908A:07"
+        },
+        {
+            "Description": "Start as Fire Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "85A4:02:00\r\n85B1:AD:8D\r\n9062:00:01"
+        },
+        {
+            "Description": "Start At 1-2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9C1C:C7"
+        },
+        {
+            "Description": "Start both players with 1 life",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "906A:00"
+        },
+        {
+            "Description": "Start both players with 6 lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "906A:05"
+        },
+        {
+            "Description": "Start both players with 9 lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "906A:08"
+        },
+        {
+            "Description": "Start Off As Big Mario And Mushrooms Make You Small (Visually Only)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F094:D0:F0"
+        },
+        {
+            "Description": "Start on 1-1 (Bad Rom Fix)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "829F:A9:AD\r\n82A0:00:3E\r\n82A1:EA:01"
+        },
+        {
+            "Description": "Start On 2nd Quest (You Can Select Worlds With The 'B' Button)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:FC\r\n908A:07"
+        },
+        {
+            "Description": "Start on Minus World",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F:A0\r\n908A:07:03\r\n9087:23:FF"
+        },
+        {
+            "Description": "Start on World 2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F\r\n908A:07\r\n9087:01"
+        },
+        {
+            "Description": "Start on World 2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F:A0\r\n908A:07:03\r\n9087:01:FF"
+        },
+        {
+            "Description": "Start on World 3",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F\r\n908A:07\r\n9087:02"
+        },
+        {
+            "Description": "Start on World 3",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F:A0\r\n908A:07:03\r\n9087:02:FF"
+        },
+        {
+            "Description": "Start On World 3 ??? (use With PIGOAP)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9C2C:CF"
+        },
+        {
+            "Description": "Start on World 4",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F\r\n908A:07\r\n9087:03"
+        },
+        {
+            "Description": "Start on World 4",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F:A0\r\n908A:07:03\r\n9087:03:FF"
+        },
+        {
+            "Description": "Start on World 5",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F\r\n908A:07\r\n9087:04"
+        },
+        {
+            "Description": "Start on World 5",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F:A0\r\n908A:07:03\r\n9087:04:FF"
+        },
+        {
+            "Description": "Start On World 5 ???",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9C1C:E6"
+        },
+        {
+            "Description": "Start on World 6",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F\r\n908A:07\r\n9087:05"
+        },
+        {
+            "Description": "Start on World 6",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F:A0\r\n908A:07:03\r\n9087:05:FF"
+        },
+        {
+            "Description": "Start On World 6 ???",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9C1C:EF"
+        },
+        {
+            "Description": "Start on World 7",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F\r\n908A:07\r\n9087:06"
+        },
+        {
+            "Description": "Start on World 7",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F:A0\r\n908A:07:03\r\n9087:06:FF"
+        },
+        {
+            "Description": "Start on World 8",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F\r\n908A:07\r\n9087:07"
+        },
+        {
+            "Description": "Start on World 8",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:5F:A0\r\n908A:07:03\r\n9087:07:FF"
+        },
+        {
+            "Description": "Start player 1 with 8 lives and player 2 with 3 lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "906B:8E"
+        },
+        {
+            "Description": "Start With 400 More Seconds, And Invincibility For The First 10 Seconds",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9189:3C"
+        },
+        {
+            "Description": "Start with 5 lives - both players",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "906A:04:02"
+        },
+        {
+            "Description": "Start with 7 lives - both players",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "906A:06:02"
+        },
+        {
+            "Description": "Start with 9 lives - both players",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "906A:08:02"
+        },
+        {
+            "Description": "Stay Big Mario after being hit",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B263:A9:49\r\nB264:00:01\r\nD936:AD:8D"
+        },
+        {
+            "Description": "Stomping Enemy Earns 8000 points (works for NWC edition to)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D9DB:A9:AD\r\nD9DC:0A:84"
+        },
+        {
+            "Description": "Stop Timer Completely",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B767:F0"
+        },
+        {
+            "Description": "Strange Invincibility",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "000E:08"
+        },
+        {
+            "Description": "Strange Levels",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9C0C:A9:2A\r\n9C0D:03:2A"
+        },
+        {
+            "Description": "Strange Levels #2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9C0C:A9:2A\r\n9C0D:02:2A"
+        },
+        {
+            "Description": "Striped Levels",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "890A:44"
+        },
+        {
+            "Description": "Striped Levels",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8909:90"
+        },
+        {
+            "Description": "Strong Gravity For Everything Except Jumping / Flying Things",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E38F:01"
+        },
+        {
+            "Description": "Super Jump",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0709:10"
+        },
+        {
+            "Description": "Super jump from a standing start only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B424:18"
+        },
+        {
+            "Description": "Super jump from running only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B426:16"
+        },
+        {
+            "Description": "Super jump from turbo running only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B428:14"
+        },
+        {
+            "Description": "Super Mega Jump, Standing Start Only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B4E5:08"
+        },
+        {
+            "Description": "Super Slow Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "EFF0:95"
+        },
+        {
+            "Description": "Super Speed Game",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BF27:27"
+        },
+        {
+            "Description": "Super Stanley Bros. Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F70B:E5"
+        },
+        {
+            "Description": "Super-jump from a standing start only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B424:18:20"
+        },
+        {
+            "Description": "Super-jump from running only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B426:16:1E"
+        },
+        {
+            "Description": "Super-jump from turbo running only",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B428:14:28"
+        },
+        {
+            "Description": "Suspended & Glide Through Mid-Air",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "001D:00"
+        },
+        {
+            "Description": "Swim On Land",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9150:F0:D0"
+        },
+        {
+            "Description": "Swim Without Water (You're Always Swimming)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9148:51"
+        },
+        {
+            "Description": "Take Any Path in Castles 4-4 and 7-4",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C115:60:AD"
+        },
+        {
+            "Description": "Take Any Powerup For Star Effect",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D80E:A9"
+        },
+        {
+            "Description": "Take No Damage From Most Enemies!  Depending On Which Version Of SMB You Are Using, You May Have To Either Become Big Mario, Or Jump On One Enemy Before Becoming Invincible. (NOTE: This Code Doesn't Work Against The  Potted Plants.)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D90F:09"
+        },
+        {
+            "Description": "Take No Damage From Touching Enemies!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D873:83"
+        },
+        {
+            "Description": "Temporary Invincibility After Being Hit Lasts 2x Longer",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D93A:10:08"
+        },
+        {
+            "Description": "Temporary Invincibility After Being Hit Lasts 3x Longer",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D93A:18:08"
+        },
+        {
+            "Description": "Temporary Invincibility After Being Hit Lasts 5x Longer",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D93A:28:08"
+        },
+        {
+            "Description": "The Box Still Looks Like It's There After You Hit It",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8AB5:AD"
+        },
+        {
+            "Description": "The First Mushroom Floats",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DFEB:0C"
+        },
+        {
+            "Description": "The Ground Is Clouds",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9484:D0:F0"
+        },
+        {
+            "Description": "The Screen Moves Too Freakin' Slow!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "AFD6:04"
+        },
+        {
+            "Description": "The Sky Is Black",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8640:01"
+        },
+        {
+            "Description": "The Sky Is Red",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8640:04"
+        },
+        {
+            "Description": "Thin Sprites And Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F2B7:06:08"
+        },
+        {
+            "Description": "Things Fly Around",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8FBA:D1"
+        },
+        {
+            "Description": "Time Running Out Hurry Up Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:40:02"
+        },
+        {
+            "Description": "Time Starts At 150 Instead Of 400 (plus About 30 Seconds Of Invincibility At The Start Of Every Life)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9189:7F"
+        },
+        {
+            "Description": "Time Starts At 600 Instead Of 400 (plus About 10 Seconds Of Invincibility At The Start Of Every Life)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9189:23"
+        },
+        {
+            "Description": "Time Starts At 900 (instead Of 400)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9C7C:CE"
+        },
+        {
+            "Description": "Time Starts At 995 Instead Of 400 (plus About 20 Seconds Of Invincibility At The Start Of Every Life)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9189:64"
+        },
+        {
+            "Description": "Time Starts With One Extra Minute (460 Instead Of 400)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9189:0B"
+        },
+        {
+            "Description": "Timer Counts Slower",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B787:38:18"
+        },
+        {
+            "Description": "Timer Counts Up Instead Of Down!!  This Code Basically Gives You As Much Time As You Want To Finish A Level. The Longer You Take To Finish A Level, The More Points You Get At The End!!",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8F87:E6"
+        },
+        {
+            "Description": "Timer Starts At 200",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "912E:02:04\r\n912F:02:03"
+        },
+        {
+            "Description": "Timer Starts At 300",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "912E:03:04\r\n9130:03:02"
+        },
+        {
+            "Description": "Timer Starts At 400",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "912F:04:03\r\n9130:04:02"
+        },
+        {
+            "Description": "Timer Starts At 500",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "912E:05:04\r\n912F:05:03\r\n9130:05:02"
+        },
+        {
+            "Description": "Timer Starts At 600",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "912E:06:04\r\n912F:06:03\r\n9130:06:02"
+        },
+        {
+            "Description": "Timer Starts At 700",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "912E:07:04\r\n912F:07:03\r\n9130:07:02"
+        },
+        {
+            "Description": "Timer Starts At 800",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "912E:08:04\r\n912F:08:03\r\n9130:08:02"
+        },
+        {
+            "Description": "Timer Starts Over When Mario Enters A Pipe Or Falls From The Sky",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:57\r\n908A:07"
+        },
+        {
+            "Description": "Timer Starts Over When Mario Enters A Pipe Or Falls From The Sky (Same As Above Except The Timer Goes Into The 900's!)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9089:F8\r\n908A:07"
+        },
+        {
+            "Description": "Toss Fireballs Over Your Head",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B6B4:FC:04"
+        },
+        {
+            "Description": "Total Silence All The Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9107:8C\r\n90E7:80"
+        },
+        {
+            "Description": "Total Silence When You Are Outside",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90E8:80\r\n90E8:00"
+        },
+        {
+            "Description": "Totally Invincible",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "079E:07"
+        },
+        {
+            "Description": "Touch Vine to End Level",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B3CF:4C:AD\r\nB3D0:FD:16\r\nB3D1:B2:04"
+        },
+        {
+            "Description": "Tropical Land",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "90A9:98"
+        },
+        {
+            "Description": "Turn All Enemies Into Goomba \"Army\"",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1F1:A9:B1\r\nC1F2:38:E9"
+        },
+        {
+            "Description": "Turn All Enemies Into Hammer Bros",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1F1:A9:B1\r\nC1F2:05:E9"
+        },
+        {
+            "Description": "Turn All Enemies Into Piranha Plant",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "C1F1:A9:B1\r\nC1F2:0D:E9"
+        },
+        {
+            "Description": "Turn Enemies Into Toad",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "96CE:40\r\nC184:05\r\nE8B4:B7"
+        },
+        {
+            "Description": "Ultra Far Apart Sprites And Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F2B7:16:08"
+        },
+        {
+            "Description": "Ultra Thin Sprites And Mario",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F2B7:05:08"
+        },
+        {
+            "Description": "Underground Level Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D81C:04"
+        },
+        {
+            "Description": "Underground Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:04:02\r\n922F:FB:FC"
+        },
+        {
+            "Description": "Underground Music All The Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9107:21"
+        },
+        {
+            "Description": "Very Low-Bouncing Fireballs",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "B6C4:FF:50"
+        },
+        {
+            "Description": "Victory Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:04:02"
+        },
+        {
+            "Description": "Walk Behind Scenery",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "03C4:20"
+        },
+        {
+            "Description": "Walk In Water or Swim In Air",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "0704:00"
+        },
+        {
+            "Description": "Walk On Air (After Jumping)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DD0F:F0:D0"
+        },
+        {
+            "Description": "Walk On Air After Jumping (alt)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DFA3:D0:F0"
+        },
+        {
+            "Description": "Walk On All Background Elements (fixed)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "94F3:10:A9"
+        },
+        {
+            "Description": "Walk On Clouds",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9506:10:88"
+        },
+        {
+            "Description": "Walk On Pits",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DCFD:52\r\nDCFB:C6"
+        },
+        {
+            "Description": "Walk RIGHT Into Any Solid Object To Enter Sub Areas",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DDCC:F0:D0"
+        },
+        {
+            "Description": "Walk Through Walls (Clean)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DE00:81\r\nB5CC:2C"
+        },
+        {
+            "Description": "Walk Thru Enemies",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D916:F0:D0"
+        },
+        {
+            "Description": "Walk Thru Enemies (alt)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D92F:F0:D0"
+        },
+        {
+            "Description": "Walk thru pipes and blocks",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "DF56:54:00"
+        },
+        {
+            "Description": "WarpZone is 6,7,8",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "96F8:00:08\r\n96FF:00:01"
+        },
+        {
+            "Description": "Water Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D81C:02"
+        },
+        {
+            "Description": "Water Music",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "922D:02:02\r\n922F:FB:FC"
+        },
+        {
+            "Description": "Water Music All The Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9107:8C\r\n90E7:A2"
+        },
+        {
+            "Description": "Water Music All The Time",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9107:8C"
+        },
+        {
+            "Description": "Weird Blocks & Coins",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "820A:ED"
+        },
+        {
+            "Description": "Weird Colors",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "890E:7C"
+        },
+        {
+            "Description": "Weird Pipes You Can Climb On",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "98E0:33"
+        },
+        {
+            "Description": "Weird Sound When You Jump",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "F3E7:E6"
+        },
+        {
+            "Description": "When Hit As Big Mario, You Die Instead Of Shrink",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "D934:D0:F0"
+        },
+        {
+            "Description": "When Little, Look Big",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9159:5E"
+        },
+        {
+            "Description": "When You Break A Brick, You Fly Off The Screen, Coming Down A Few Seconds Later",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BE10:D6"
+        },
+        {
+            "Description": "When You Hit Something, It Appears In The Sky",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BFA0:83"
+        },
+        {
+            "Description": "Windy",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BF33:33"
+        },
+        {
+            "Description": "World -1 (Minus World)",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9087:23"
+        },
+        {
+            "Description": "World 0-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9087:17"
+        },
+        {
+            "Description": "World H-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9087:10"
+        },
+        {
+            "Description": "World I-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9087:11"
+        },
+        {
+            "Description": "World J-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9087:12"
+        },
+        {
+            "Description": "World K-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9087:13"
+        },
+        {
+            "Description": "World L-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9087:14"
+        },
+        {
+            "Description": "World M-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9087:15"
+        },
+        {
+            "Description": "World N-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9087:16"
+        },
+        {
+            "Description": "World X-1",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9087:20"
+        },
+        {
+            "Description": "Wrong Pipe Leads To Next Area In World 8-4",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "9E23:E7:E1\r\n9E33:EC:E1\r\n9E42:02:65"
+        },
+        {
+            "Description": "X-ray Vision (bizarre).  Shows Where Hidden Blocks Are",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8E1F:E5"
+        },
+        {
+            "Description": "You Can Jump Over The Castle At The End Of World 1-1 And Keep On Going. Also, Going Down Tubes Does Weird Things",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "951A:E6"
+        },
+        {
+            "Description": "You Can Position Mario Anywhere On The Screen (even When He's Moving) By Holding Down The  \"A\" Button On Controller #2",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8E8F:54"
+        },
+        {
+            "Description": "You Can Run Fast",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "E5F8:8C"
+        },
+        {
+            "Description": "You Can't Get Extra Lives",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "84E6:AD\r\nBC1B:AD"
+        },
+        {
+            "Description": "You can't pause the game",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "81A1:00"
+        },
+        {
+            "Description": "You can't see how many lives you have",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "8840:A9"
+        },
+        {
+            "Description": "You Get An Extra Life When You Collect A Coin",
+            "Type": "NesCustom",
+            "Enabled": false,
+            "Codes": "BC13:01\r\nE4AA:01"
+        }
+    ]
+}
