@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LoveByte</title>
+  <link id="favicon" rel="icon" type="image/png" href="logo.jpeg?v=2" />
+  <link rel="shortcut icon" href="logo.jpeg?v=2" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/jsnes/dist/jsnes.min.js"></script>
+  <style>
+    .brand-logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid #1d9bf0;
+      box-shadow: 0 0 12px rgba(29, 155, 240, 0.55);
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img id="brand-logo" src="logo.jpeg" alt="LoveByte" class="brand-logo" />
+      <h1>LoveByte</h1>
+      <span id="rom-name" class="rom-badge">No ROM loaded</span>
+    </div>
+
+    <div class="actions">
+      <label class="btn btn-primary">
+        Load ROM
+        <input type="file" id="rom-input" accept=".nes" hidden />
+      </label>
+      <button id="btn-pause" class="btn" disabled>Pause</button>
+      <button id="btn-reset" class="btn" disabled>Reset</button>
+      <button id="btn-mute" class="btn">Sound: On</button>
+      <button id="btn-crt" class="btn">CRT: Off</button>
+      <button id="btn-controls" class="btn">Controls</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Center Stage -->
+    <section class="stage" id="drop-zone">
+      <div class="screen-frame" id="screen-frame">
+        <canvas id="nes-canvas" width="256" height="240"></canvas>
+        <div id="empty-state" class="empty-state">
+          <p class="empty-title">Drop a <code>.nes</code> ROM here</p>
+          <p class="empty-sub">or click <strong>Load ROM</strong> in the top bar</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Sidebar: Hacks -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-title-row">
+          <h2>Hacks</h2>
+          <span id="active-count" class="count-pill">0 active</span>
+        </div>
+
+        <div class="cheat-pack-row">
+          <select id="cheat-pack-select" class="select">
+            <option value="">Select hack pack...</option>
+          </select>
+          <label class="btn btn-small" title="Upload Mesen .json or NESten .cht file">
+            + Cheat
+            <input type="file" id="cheat-input" accept=".json,.cht" hidden />
+          </label>
+        </div>
+
+        <input
+          type="text"
+          id="cheat-search"
+          class="search-input"
+          placeholder="Search hacks..."
+        />
+      </div>
+
+      <div id="cheat-list" class="cheat-list">
+        <div class="cheat-empty">Load a ROM or select a hack pack to see cheats.</div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Editable Controls Modal -->
+  <div id="controls-modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Player 1 Controls</h3>
+        <button id="btn-close-modal" class="icon-btn">&times;</button>
+      </div>
+      <p class="modal-hint">Click any button below, then press the key you want to bind.</p>
+      <div id="keybind-list" class="keybind-grid"></div>
+      <div class="modal-footer">
+        <button id="btn-reset-keys" class="btn">Reset Defaults</button>
+        <button id="btn-done-keys" class="btn btn-primary">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    function updateCircularFavicon() {
+      const logoImg = document.getElementById("brand-logo");
+      if (!logoImg || !logoImg.naturalWidth) return;
+      const c = document.createElement("canvas");
+      c.width = 64;
+      c.height = 64;
+      const g = c.getContext("2d");
+      g.beginPath();
+      g.arc(32, 32, 32, 0, Math.PI * 2);
+      g.clip();
+      g.drawImage(logoImg, 0, 0, 64, 64);
+      document.getElementById("favicon").href = c.toDataURL("image/png");
+    }
+
+    const logoEl = document.getElementById("brand-logo");
+    if (logoEl.complete) updateCircularFavicon();
+    else logoEl.addEventListener("load", updateCircularFavicon);
+  </script>
+</body>
+</html>
